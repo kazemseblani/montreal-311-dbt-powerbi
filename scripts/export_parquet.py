@@ -1,5 +1,6 @@
 """Export the dbt marts from DuckDB to Parquet files for Power BI."""
 
+import argparse
 from pathlib import Path
 
 import duckdb
@@ -7,8 +8,8 @@ import duckdb
 # --------------------------------------------------------------------------- #
 # Configuration
 # --------------------------------------------------------------------------- #
-DB_PATH = "data/montreal_311.duckdb"
-EXPORT_DIR = Path("data/exports")
+DEFAULT_DB_PATH = "data/montreal_311.duckdb"
+DEFAULT_EXPORT_DIR = "data/exports"
 MART_TABLES = [
     "dim_date",
     "dim_borough",
@@ -20,15 +21,24 @@ MART_TABLES = [
 ]
 
 
-def main() -> None:
-    try:
-        con = duckdb.connect(DB_PATH, read_only=True)
-    except duckdb.Error as exc:
-        raise SystemExit(f"Could not open {DB_PATH}. Run `dbt build` first. ({exc})")
+def parse_args(argv=None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--db", default=DEFAULT_DB_PATH, help="DuckDB file built by dbt.")
+    parser.add_argument("--out", default=DEFAULT_EXPORT_DIR, help="Folder for the Parquet files.")
+    return parser.parse_args(argv)
 
-    EXPORT_DIR.mkdir(parents=True, exist_ok=True)
+
+def main(argv=None) -> None:
+    args = parse_args(argv)
+    try:
+        con = duckdb.connect(args.db, read_only=True)
+    except duckdb.Error as exc:
+        raise SystemExit(f"Could not open {args.db}. Run `dbt build` first. ({exc})")
+
+    export_dir = Path(args.out)
+    export_dir.mkdir(parents=True, exist_ok=True)
     for table in MART_TABLES:
-        target = EXPORT_DIR / f"{table}.parquet"
+        target = export_dir / f"{table}.parquet"
         con.sql(
             f"COPY (SELECT * FROM main.{table}) "
             f"TO '{target.as_posix()}' (FORMAT PARQUET, COMPRESSION ZSTD)"

@@ -5,3 +5,7 @@ montreal_311:
       type: duckdb
       path: data/montreal_311.duckdb
       threads: 4
+    ci:
+      type: duckdb
+      path: data/ci.duckdb
+      threads: 4

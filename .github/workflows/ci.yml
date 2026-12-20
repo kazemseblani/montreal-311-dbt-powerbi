@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  dbt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Prepare data folder
+        run: mkdir -p data
+
+      - name: Build and test the dbt project on the sample data
+        run: dbt build --target ci --vars "{raw_311_path: tests/fixtures/requetes311_sample.csv}"
+
+      - name: Export marts to Parquet
+        run: python scripts/export_parquet.py --db data/ci.duckdb --out data/ci_exports

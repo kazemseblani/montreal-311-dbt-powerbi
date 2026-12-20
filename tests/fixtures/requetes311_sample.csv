@@ -1,0 +1,601 @@
+ID_UNIQUE,NATURE,ACTI_NOM,TYPE_LIEU_INTERV,RUE,RUE_INTERSECTION1,RUE_INTERSECTION2,LOC_ERREUR_GDT,ARRONDISSEMENT,ARRONDISSEMENT_GEO,LIN_CODE_POSTAL,DDS_DATE_CREATION,PROVENANCE_ORIGINALE,PROVENANCE_TELEPHONE,PROVENANCE_COURRIEL,PROVENANCE_PERSONNE,PROVENANCE_COURRIER,PROVENANCE_TELECOPIEUR,PROVENANCE_INSTANCE,PROVENANCE_MOBILE,PROVENANCE_MEDIASOCIAUX,PROVENANCE_SITEINTERNET,UNITE_RESP_PARENT,LOC_LONG,LOC_LAT,LOC_X,LOC_Y,DERNIER_STATUT,DATE_DERNIER_STATUT
+9000110,Requete,Puisard/TH-Couvercle bruyant,,,,,,Senneville,,,2025-01-01T05:21:51,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.608,45.58762,,,Terminée,2025-01-02T13:41:50
+9000469,Requete,Chalet de parc,,,,,,Ville de Montréal,,,2025-01-01T21:45:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.64546,45.45717,,,Terminée,2025-01-06T03:34:21
+,Information,IRP - Police,,,,,,,,,2025-01-02T00:39:22,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-02T00:39:22
+9000389,Requete,Travaux Élagage,,,,,,Côte-Saint-Luc,,,2025-01-02T05:43:23,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.65421,45.40044,,,Terminée,2025-01-08T12:43:13
+9000588,Requete,Dépôt illégal - Déchets,,,,,,Ville-Marie,,,2025-01-02T06:52:06,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.50702,45.54724,,,Terminée,2025-01-03T10:09:08
+9000262,Requete,Collecte d'arbres de Noël,,,,,,Ahuntsic - Cartierville,,,2025-01-02T07:49:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.7882,45.47847,,,Terminée,2025-01-06T04:13:44
+,Information,Arbre tombé,,,,,,,,,2025-01-02T19:11:17,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-02T19:11:17
+9000090,Requete,"*Bac de recyclage Endommagé, perdu, volé",,,,,,Saint-Léonard,,,2025-01-02T23:18:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.65934,45.60718,,,Terminée,2025-01-05T09:37:58
+9000315,Requete,Chaussée glissante,,,,,,Saint-Léonard,,,2025-01-03T09:30:41,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.87369,45.57159,,,Refusée,2025-01-10T11:08:53
+,Information,Entrée d'eau en plomb-Autre demande,,,,,,,,,2025-01-03T09:37:10,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-03T09:37:10
+,Information,Ouverture d'entrée d'eau,,,,,,,,,2025-01-03T11:01:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-03T11:01:22
+9000054,Requete,Graffitis haineux,,,,,,Westmount,,,2025-01-05T14:17:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.50848,45.5199,,,Prise en charge,2025-01-06T13:50:56
+9000329,Requete,Chaussée glissante,,,,,,Dollard-des-Ormeaux,,,2025-01-05T18:28:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.7451,45.49357,,,Terminée,2025-01-09T16:46:55
+9000408,Requete,Graffitis haineux,,,,,,Dollard-des-Ormeaux,,,2025-01-06T01:27:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.50018,45.63005,,,Terminée,2025-01-07T23:24:09
+9000404,Requete,Gazon - Réparation,,,,,,Montréal-Ouest,,,2025-01-06T17:23:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.93441,45.66503,,,Refusée,2025-01-07T16:32:57
+,Information,Distribution au comptoir du bac montréalais (67 litres),,,,,,,,,2025-01-07T00:51:10,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-07T00:51:10
+,Information,Subvention - Habitation - Service central,,,,,,,,,2025-01-07T01:07:32,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-07T01:07:32
+9000152,Requete,Manque d'eau,,,,,,Montréal-Ouest,,,2025-01-07T01:10:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.91364,45.42205,,,Terminée,2025-01-09T01:41:28
+9000345,Requete,Trottoir glissant,,,,,,Saint-Léonard,,,2025-01-07T06:12:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.61807,45.46296,,,Terminée,2025-01-07T15:11:41
+9000342,Requete,Puisard/TH-Refoulement/Débordement/Blocage,,,,,,Senneville,,,2025-01-07T08:22:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.89906,45.56492,,,Terminée,2025-01-11T18:59:19
+,Information,Entrée d'eau en plomb-Autre demande,,,,,,,,,2025-01-07T20:48:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-07T20:48:22
+,Information,Fermeture d'entrée d'eau,,,,,,,,,2025-01-08T00:03:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-08T00:03:25
+9000528,Requete,"Bac de déchets - Endommagé, perdu, volé",,,,,,Verdun,,,2025-01-08T08:33:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.74699,45.52229,,,Terminée,2025-01-13T12:40:44
+9000550,Requete,Graffitis - Domaine privé,,,,,,Pierrefonds - Roxboro,,,2025-01-08T17:58:09,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,-73.77967,45.513,,,Terminée,2025-01-11T02:33:48
+9000228,Requete,Nettoyage du domaine public,,,,,,Rosemont - La Petite-Patrie,,,2025-01-08T23:58:45,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.76254,45.63009,,,Terminée,2025-01-09T22:06:47
+,Information,Encaissement - Oasis,,,,,,,,,2025-01-09T06:18:20,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-09T06:18:20
+,Information,Branche tombée,,,,,,,,,2025-01-10T00:42:26,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-10T00:42:26
+,Information,Graffitis haineux,,,,,,,,,2025-01-10T00:59:40,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-10T00:59:40
+9000012,Requete,Fermeture d'entrée d'eau,,,,,,Hampstead,,,2025-01-10T03:34:41,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.73938,45.57877,,,Terminée,2025-01-10T08:18:13
+,Information,Bac roulant - Résidus alimentaires,,,,,,,,,2025-01-10T07:30:41,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-10T07:30:41
+,Information,*Z-Puisard,,,,,,,,,2025-01-10T19:59:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-10T19:59:19
+9000245,Requete,Installations sportives extérieures - Entretien,,,,,,Le Sud-Ouest,,,2025-01-10T23:19:56,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.75153,45.45724,,,Terminée,2025-01-11T19:18:00
+9000196,Requete,Installations sportives intérieures - Entretien,,,,,,Le Plateau-Mont-Royal,,,2025-01-11T08:11:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.65752,45.65175,,,Terminée,2025-01-11T10:15:13
+9000429,Requete,Changement d'adresse - Taxes foncières,,,,,,Extérieur de Montréal,,,2025-01-11T09:35:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.82331,45.47958,,,Terminée,2025-01-15T05:46:02
+9000339,Commentaire,Encaissement - Urbanisme et Permis,,,,,,Westmount,,,2025-01-11T09:50:47,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.76589,45.59592,,,Terminée,2025-01-12T20:43:28
+,Information,"*Bac de recyclage Endommagé, perdu, volé",,,,,,,,,2025-01-11T14:18:38,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-11T14:18:38
+,Information,Grand parc,,,,,,,,,2025-01-11T18:21:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-11T18:21:53
+,Information,*Legacy activity,,,,,,,,,2025-01-11T20:34:07,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-11T20:34:07
+,Information,Opération déneigement,,,,,,,,,2025-01-12T05:57:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-12T05:57:03
+,Information,Abattage d'arbre,,,,,,,,,2025-01-12T10:22:17,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-12T10:22:17
+9000401,Plainte,Plantation d'arbre,,,,,,Lachine,,,2025-01-12T23:23:57,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.83353,45.5747,,,Terminée,2025-01-14T08:55:19
+9000549,Requete,Logement - Inspection,,,,,,Sainte-Anne-de-Bellevue,,,2025-01-13T04:57:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5533,45.67537,,,Refusée,2025-01-14T13:13:39
+,Information,SRRR,,,,,,,,,2025-01-13T08:12:06,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-13T08:12:06
+,Information,Contrôle animalier,,,,,,,,,2025-01-13T17:07:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-13T17:07:14
+9000010,Commentaire,Mesure d'apaisement - Circulation,,,,,,Pointe-Claire,,,2025-01-13T20:27:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.88717,45.44286,,,Terminée,2025-01-15T08:43:05
+9000278,Requete,Balai mécanique,,,,,,Saint-Laurent,,,2025-01-14T01:35:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.61053,45.56193,,,Terminée,2025-01-15T14:39:00
+9000362,Requete,Puisard/TH-Première intervention,,,,,,Montréal-Nord,,,2025-01-14T06:49:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.67277,45.67597,,,Terminée,2025-01-15T00:04:19
+,Information,Piste cyclable déneigement,,,,,,,,,2025-01-14T09:13:13,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,,,,,,2025-01-14T09:13:13
+9000312,Requete,Mobilier urbain,,,,,,Lachine,,,2025-01-15T06:33:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.81128,45.40156,,,Terminée,2025-01-16T14:46:38
+,Information,Mobilier de parc,,,,,,,,,2025-01-15T09:14:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-15T09:14:52
+,Information,Encombrants non ramassés,,,,,,,,,2025-01-15T15:23:21,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,,,,,,2025-01-15T15:23:21
+9000317,Commentaire,Prise de rendez-vous,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-01-15T22:28:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.52303,45.4914,,,Terminée,2025-01-17T18:33:37
+9000198,Requete,Mobilier de parc,,,,,,Montréal-Est,,,2025-01-16T09:13:07,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.82035,45.43336,,,Annulée,2025-01-19T04:48:28
+,Information,Collecte des matières organiques,,,,,,,,,2025-01-17T01:16:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-17T01:16:22
+,Information,Arbre tombé,,,,,,,,,2025-01-17T11:10:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-17T11:10:33
+9000387,Requete,Permis de construction - rénovation,,,,,,Saint-Léonard,,,2025-01-17T18:35:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.68374,45.53918,,,Terminée,2025-01-18T20:40:09
+9000361,Requete,Mesure d'apaisement - Circulation,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-01-18T08:18:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.64529,45.59247,,,Terminée,2025-01-18T18:55:55
+9000004,Requete,Travaux Élagage,,,,,,Pointe-Claire,,,2025-01-19T00:13:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5121,45.56087,,,Terminée,2025-01-19T03:25:31
+9000484,Requete,Signalisation non autorisée - Analyse,,,,,,Hampstead,,,2025-01-19T01:11:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.73479,45.60697,,,Terminée,2025-01-20T21:05:23
+9000428,Plainte,Encaissement et remboursement,,,,,,Outremont,,,2025-01-19T01:53:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.75461,45.5822,,,Terminée,2025-01-27T15:27:24
+9000562,Requete,Collecte de déchets,,,,,,Dorval,,,2025-01-19T02:17:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.63606,45.66245,,,Terminée,2025-01-21T07:26:59
+,Information,Localisation / Entretien Entrée d'eau,,,,,,,,,2025-01-19T22:51:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-19T22:51:47
+,Information,Grand parc - Agrile du frêne,,,,,,,,,2025-01-19T23:14:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-19T23:14:55
+9000596,Requete,"*Bac de déchets Endommagé, perdu, volé",,,,,,Côte-Saint-Luc,,,2025-01-20T05:15:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.78786,45.47793,,,Terminée,2025-01-20T12:32:47
+,Information,Collecte de résidus alimentaires,,,,,,,,,2025-01-20T08:03:06,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-20T08:03:06
+,Information,Distribution au comptoir du bac montréalais (67 litres),,,,,,,,,2025-01-20T21:17:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-20T21:17:42
+,Information,"Bac de déchets - Endommagé, perdu, volé",,,,,,,,,2025-01-21T16:42:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-21T16:42:49
+9000298,Requete,"*Bac de recyclage Endommagé, perdu, volé",,,,,,Dollard-des-Ormeaux,,,2025-01-21T18:43:57,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.7714,45.4802,,,Terminée,2025-01-22T15:40:41
+9000560,Requete,Entretien d'édifices municipaux,,,,,,Le Plateau-Mont-Royal,,,2025-01-22T01:58:24,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.54428,45.45323,,,Terminée,2025-01-22T13:38:15
+9000151,Requete,Nettoyage du domaine public,,,,,,Ville de Montréal,,,2025-01-22T04:13:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.6605,45.49049,,,Terminée,2025-01-28T05:28:16
+,Information,Gazon - Réparation,,,,,,,,,2025-01-22T05:41:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-22T05:41:54
+,Information,Mobilier de parc,,,,,,,,,2025-01-22T10:38:43,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-22T10:38:43
+,Information,Dépôt Illégal - Neige,,,,,,,,,2025-01-22T17:20:28,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-22T17:20:28
+9000321,Requete,Localisation / Entretien Entrée d'eau,,,,,,Pointe-Claire,,,2025-01-23T02:45:20,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.85566,45.68289,,,Terminée,2025-01-23T04:43:12
+9000343,Requete,Aménagement de parc,,,,,,Montréal-Ouest,,,2025-01-23T04:14:29,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5046,45.56391,,,Terminée,2025-01-23T07:18:05
+9000331,Requete,Signalisation écrite -  Entretien,,,,,,Saint-Léonard,,,2025-01-23T08:20:10,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.70164,45.5548,,,Terminée,2025-01-31T07:43:23
+9000170,Plainte,Puisard/TH-Refoulement/Débordement/Blocage,,,,,,Dorval,,,2025-01-23T08:44:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.56998,45.42644,,,Terminée,2025-01-26T20:58:52
+,Information,Mobilier urbain,,,,,,,,,2025-01-23T09:56:11,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,,,,,,2025-01-23T09:56:11
+,Information,Déchets - Non ramassés,,,,,,,,,2025-01-23T18:43:59,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-23T18:43:59
+9000379,Requete,Pression Faible/Forte,,,,,,LaSalle,,,2025-01-23T22:11:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.72015,45.54884,,,Terminée,2025-01-24T20:09:04
+9000554,Requete,Abattage d'arbre,,,,,,Sainte-Anne-de-Bellevue,,,2025-01-23T23:27:31,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.87744,45.46321,,,Terminée,2025-01-27T08:25:56
+,Information,Fuite d'eau,,,,,,,,,2025-01-24T07:10:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-24T07:10:03
+9000217,Requete,Fuite d'eau,,,,,,Beaconsfield,,,2025-01-24T19:31:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.63071,45.60035,,,Terminée,2025-01-25T02:08:50
+9000058,Requete,Piste cyclable déneigement,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-01-25T04:47:45,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.86367,45.56632,,,Terminée,2025-01-26T17:51:50
+9000146,Requete,Animal mort,,,,,,Côte-Saint-Luc,,,2025-01-25T10:50:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.59511,45.63231,,,Terminée,2025-01-31T13:34:30
+,Information,Aménagement de parc,,,,,,,,,2025-01-25T12:16:28,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-25T12:16:28
+9000048,Requete,Dépôt illégal - Déchets,,,,,,Le Plateau-Mont-Royal,,,2025-01-25T17:56:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.69805,45.5061,,,Terminée,2025-01-26T14:36:25
+9000221,Requete,Piste cyclable déneigement,,,,,,Ville de Montréal,,,2025-01-26T04:46:39,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.76575,45.52324,,,Acceptée,2025-01-30T00:08:27
+9000046,Requete,Airbnb,,,,,,Le Sud-Ouest,,,2025-01-26T09:39:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5526,45.42257,,,Terminée,2025-01-28T20:55:21
+9000269,Requete,Terrain insalubre - Domaine privé,,,,,,Anjou,,,2025-01-26T14:54:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5826,45.51878,,,Terminée,2025-01-31T13:19:05
+,Information,Encaissement - Oasis,,,,,,,,,2025-01-26T16:37:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-26T16:37:04
+9000393,Requete,Nid-de-poule,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-01-26T22:13:10,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.80825,45.4783,,,Terminée,2025-01-27T08:18:17
+,Information,Chaussée glissante,,,,,,,,,2025-01-26T23:56:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-26T23:56:25
+9000553,Requete,SRRR,,,,,,Outremont,,,2025-01-27T23:38:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.62721,45.50867,,,Terminée,2025-01-28T11:21:39
+,Information,Trottoir glissant,,,,,,,,,2025-01-28T02:17:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-28T02:17:37
+9000182,Requete,*Y-Égout - Divers,,,,,,Baie-d'Urfé,,,2025-01-28T11:06:14,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.66043,45.56768,,,Terminée,2025-02-05T19:18:40
+9000162,Requete,Parc - Propreté,,,,,,Ville de Montréal,,,2025-01-28T19:36:01,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.76108,45.46454,,,Terminée,2025-01-28T21:50:31
+,Information,Chalet de parc,,,,,,,,,2025-01-28T23:26:26,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-28T23:26:26
+,Information,Mobilier urbain,,,,,,,,,2025-01-28T23:48:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-28T23:48:46
+9000240,Requete,Centre de services 311,,,,,,Côte-Saint-Luc,,,2025-01-29T00:20:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.7163,45.64119,,,Terminée,2025-01-29T10:56:45
+,Information,Puisard/TH-Couvercle bruyant,,,,,,,,,2025-01-29T00:43:40,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-29T00:43:40
+9000439,Requete,Voirie - Divers,,,,,,Beaconsfield,,,2025-01-29T17:09:45,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.71614,45.65699,,,Terminée,2025-01-31T05:37:30
+9000241,Requete,Signalisation cachée par des végétaux,,,,,,Baie-d'Urfé,,,2025-01-29T22:06:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.72171,45.57812,,,Terminée,2025-01-31T10:03:09
+,Information,Parc - Divers,,,,,,,,,2025-01-29T22:38:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-01-29T22:38:35
+9000594,Requete,Entrée d'eau en plomb-Autre demande,,,,,,Ville de Montréal,,,2025-01-30T00:56:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.80792,45.56019,,,Terminée,2025-02-05T18:02:28
+9000466,Requete,Puisard/TH-Couvercle Abs./Déplacé,,,,,,Montréal-Nord,,,2025-01-30T06:40:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.62795,45.49492,,,Terminée,2025-02-12T05:26:36
+,Information,Contrôle animalier,,,,,,,,,2025-01-30T06:55:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-30T06:55:18
+9000178,Requete,Grand parc - Agrile du frêne,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-01-30T07:03:48,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.75301,45.47432,,,Terminée,2025-02-02T09:51:29
+9000293,Requete,Déchets - Non ramassés,,,,,,Côte-Saint-Luc,,,2025-01-30T14:17:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.58028,45.4772,,,Terminée,2025-02-08T05:08:11
+9000156,Requete,Signalisation - Neige,,,,,,Dorval,,,2025-01-30T15:20:56,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.69963,45.64353,,,Terminée,2025-01-30T22:39:37
+,Information,Recettes diverses,,,,,,,,,2025-01-31T00:07:44,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,,,,,,2025-01-31T00:07:44
+,Information,Feux de circulation - Entretien,,,,,,,,,2025-01-31T02:05:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-31T02:05:48
+9000036,Requete,Occupation du domaine public,,,,,,Saint-Léonard,,,2025-01-31T13:41:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.52628,45.52113,,,Terminée,2025-02-03T22:39:34
+9000357,Requete,Pression Faible/Forte,,,,,,Baie-d'Urfé,,,2025-01-31T16:15:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.53027,45.44769,,,Acceptée,2025-02-07T21:09:20
+,Information,Borne d'incendie - Entretien,,,,,,,,,2025-01-31T20:51:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-01-31T20:51:55
+9000548,Commentaire,Parc - Divers,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-01-31T22:01:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.73056,45.46565,,,Terminée,2025-02-09T07:36:45
+,Information,Collecte d'arbres de Noël,,,,,,,,,2025-01-31T23:54:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-01-31T23:54:19
+9000234,Commentaire,Mesure d'apaisement - Circulation,,,,,,Westmount,,,2025-02-01T00:15:15,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.55442,45.54004,,,Terminée,2025-02-03T01:54:41
+,Information,Puisard/TH-Première intervention,,,,,,,,,2025-02-01T12:07:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-01T12:07:36
+,Information,Nettoyage du domaine public,,,,,,,,,2025-02-02T07:18:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-02-02T07:18:57
+,Information,Collecte des matières recyclables,,,,,,,,,2025-02-02T12:06:58,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,,,,,,2025-02-02T12:06:58
+,Information,Collecte d'arbres de Noël,,,,,,,,,2025-02-03T02:38:41,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-03T02:38:41
+,Information,Essouchement,,,,,,,,,2025-02-03T05:51:09,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-03T05:51:09
+9000102,Requete,Puisard/TH-Couvercle Abs./Déplacé,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-02-03T18:01:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.63187,45.46944,,,Terminée,2025-02-05T15:43:44
+,Information,Trottoir ou bordure - Réparation,,,,,,,,,2025-02-04T01:11:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-02-04T01:11:52
+,Information,Itinérance et cohabitation sociale,,,,,,,,,2025-02-04T03:41:28,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-02-04T03:41:28
+9000086,Plainte,Graffitis - Domaine public,,,,,,Sainte-Anne-de-Bellevue,,,2025-02-04T04:51:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.57842,45.53946,,,Terminée,2025-02-06T12:28:55
+9000419,Commentaire,*Y-Égout - Divers,,,,,,Saint-Laurent,,,2025-02-04T12:10:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.90315,45.59189,,,Terminée,2025-02-07T06:35:05
+9000559,Requete,Puisard/TH-Première intervention,,,,,,LaSalle,,,2025-02-05T07:38:29,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.77654,45.46894,,,Terminée,2025-02-12T23:38:32
+9000204,Requete,Animaux sauvages - Nuisance,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-02-05T09:28:37,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.80798,45.66574,,,Terminée,2025-02-05T12:42:07
+9000337,Requete,*Y-Eau - Divers,,,,,,Montréal-Est,,,2025-02-05T13:02:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.66402,45.45573,,,Terminée,2025-02-08T02:37:27
+9000592,Requete,Chalet de parc,,,,,,Pierrefonds - Roxboro,,,2025-02-05T17:05:59,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.50933,45.57142,,,Terminée,2025-02-06T16:42:53
+,Information,Bruit,,,,,,,,,2025-02-06T10:00:56,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-02-06T10:00:56
+,Information,Prise de rendez-vous,,,,,,,,,2025-02-06T13:13:56,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-06T13:13:56
+9000035,Plainte,Nid-de-poule,,,,,,Sainte-Anne-de-Bellevue,,,2025-02-06T20:59:17,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.56628,45.55086,,,Terminée,2025-02-07T00:41:31
+9000586,Requete,"*Bac de recyclage Endommagé, perdu, volé",,,,,,Saint-Léonard,,,2025-02-06T22:14:41,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.78979,45.6509,,,Terminée,2025-02-07T14:33:37
+9000030,Requete,Localisation / Entretien Entrée d'eau,,,,,,LaSalle,,,2025-02-06T22:26:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.56239,45.53294,,,Terminée,2025-02-13T03:51:42
+9000094,Requete,Panier de rue à vider,,,,,,Dorval,,,2025-02-07T04:38:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.94363,45.45383,,,Terminée,2025-02-08T05:56:27
+9000449,Requete,Terrain insalubre - Domaine privé,,,,,,Dorval,,,2025-02-07T10:20:33,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.82671,45.61139,,,Terminée,2025-02-07T14:04:40
+9000517,Requete,Info-travaux - Arrondissement,,,,,,Le Sud-Ouest,,,2025-02-07T13:45:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.75717,45.51316,,,Prise en charge,2025-02-11T13:24:13
+,Information,Info-travaux - Arrondissement,,,,,,,,,2025-02-08T03:26:20,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-08T03:26:20
+9000173,Requete,Info-travaux - Arrondissement,,,,,,Pointe-Claire,,,2025-02-08T07:21:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.60806,45.62633,,,Prise en charge,2025-02-11T06:32:28
+9000333,Requete,Collecte des matières recyclables,,,,,,LaSalle,,,2025-02-08T07:35:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.59022,45.5732,,,Terminée,2025-02-09T07:05:07
+9000415,Requete,Fermeture d'une conduite d'eau - Urgence,,,,,,Montréal-Nord,,,2025-02-09T02:53:31,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.56908,45.63231,,,Terminée,2025-02-09T14:23:59
+9000111,Requete,Panier de parc à vider,,,,,,Anjou,,,2025-02-09T12:39:00,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.67601,45.69194,,,Terminée,2025-02-11T12:23:17
+9000330,Requete,Éclairage existant - Entretien,,,,,,LaSalle,,,2025-02-10T04:04:17,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.58542,45.49008,,,Terminée,2025-02-11T23:26:12
+9000159,Requete,Signalisation écrite -  Entretien,,,,,,Ville-Marie,,,2025-02-11T07:26:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.58675,45.57223,,,Terminée,2025-02-12T16:25:22
+,Information,Puisard/TH-Refoulement/Débordement/Blocage,,,,,,,,,2025-02-11T11:55:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-11T11:55:14
+9000370,Requete,*Z-Puisard,,,,,,Mont-Royal,,,2025-02-11T21:26:05,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.76898,45.52707,,,Terminée,2025-02-15T15:13:02
+9000558,Plainte,Encaissement et remboursement,,,,,,Montréal-Nord,,,2025-02-12T01:23:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.5808,45.63838,,,Terminée,2025-02-13T15:28:53
+9000520,Requete,Entretien d'édifices municipaux,,,,,,Lachine,,,2025-02-12T17:05:50,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.55247,45.50482,,,Terminée,2025-02-15T00:32:41
+,Information,Collecte de résidus verts,,,,,,,,,2025-02-13T02:46:19,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-02-13T02:46:19
+9000220,Requete,Maladie ou insectes - Arbre,,,,,,Dorval,,,2025-02-13T13:02:30,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.50764,45.54022,,,Terminée,2025-02-13T14:57:33
+,Information,*Z-Puisard,,,,,,,,,2025-02-13T19:26:26,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,,,,,,2025-02-13T19:26:26
+,Information,Manque d'eau,,,,,,,,,2025-02-14T11:26:28,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-02-14T11:26:28
+9000296,Requete,Bruit,,,,,,Sainte-Anne-de-Bellevue,,,2025-02-14T22:33:28,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.94292,45.59779,,,Terminée,2025-02-15T03:02:50
+9000006,Requete,Extermination à l'extérieur - Insectes,,,,,,Dollard-des-Ormeaux,,,2025-02-15T04:53:02,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.82986,45.46285,,,Terminée,2025-02-15T17:39:54
+9000141,Requete,Extermination à l'extérieur - Insectes,,,,,,Extérieur de Montréal,,,2025-02-15T14:14:50,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,-73.61598,45.52574,,,Terminée,2025-02-19T16:06:41
+9000263,Requete,Dépôt Illégal - Neige,,,,,,Baie-d'Urfé,,,2025-02-15T21:14:59,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.66258,45.60709,,,Terminée,2025-02-17T23:31:12
+9000430,Requete,Recettes diverses,,,,,,Lachine,,,2025-02-16T03:03:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.65209,45.48836,,,Terminée,2025-02-16T03:19:48
+9000112,Requete,Bac roulant,,,,,,Le Sud-Ouest,,,2025-02-16T11:12:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.89714,45.53843,,,Terminée,2025-02-17T05:31:52
+,Information,Borne d'incendie - Entretien,,,,,,,,,2025-02-16T15:53:19,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,,,,,,2025-02-16T15:53:19
+,Information,Déchets - Non ramassés,,,,,,,,,2025-02-16T16:06:08,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,,,,,,2025-02-16T16:06:08
+9000200,Requete,Collecte de déchets,,,,,,Pierrefonds - Roxboro,,,2025-02-16T23:30:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.91147,45.59931,,,Terminée,2025-02-19T12:23:25
+9000171,Requete,Opération déneigement,,,,,,Saint-Laurent,,,2025-02-17T05:56:13,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.87434,45.49992,,,Terminée,2025-02-21T08:33:07
+9000249,Requete,IRP - Fermeture de rue,,,,,,Senneville,,,2025-02-17T20:51:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.79304,45.49511,,,Terminée,2025-02-21T09:14:35
+,Information,Bac roulant - Matières recyclables,,,,,,,,,2025-02-18T19:40:28,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,,,,,,2025-02-18T19:40:28
+,Information,Signalisation non autorisée - Analyse,,,,,,,,,2025-02-19T12:55:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-02-19T12:55:37
+,Information,Graffitis - Domaine privé,,,,,,,,,2025-02-20T04:00:34,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-20T04:00:34
+,Information,Graffitis - Domaine privé,,,,,,,,,2025-02-20T07:55:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-20T07:55:12
+9000460,Requete,Distribution de sacs,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-02-20T09:00:50,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.62898,45.50295,,,Terminée,2025-02-22T22:07:21
+9000545,Plainte,IRP - Police,,,,,,Saint-Laurent,,,2025-02-20T14:33:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.68468,45.66743,,,Terminée,2025-02-21T23:21:00
+,Information,Développement social,,,,,,,,,2025-02-20T18:57:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-02-20T18:57:55
+9000443,Requete,Encaissement - Oasis,,,,,,Kirkland,,,2025-02-21T06:57:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.54969,45.41163,,,Terminée,2025-02-22T20:06:10
+,Information,Gazon ou mauvaises herbes - Domaine public,,,,,,,,,2025-02-21T11:58:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-02-21T11:58:46
+,Information,Signalisation non autorisée - Analyse,,,,,,,,,2025-02-21T12:42:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-21T12:42:08
+9000512,Requete,Panier de parc à vider,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-02-21T20:12:32,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.70647,45.4612,,,Terminée,2025-02-27T07:52:37
+9000233,Requete,Balai mécanique,,,,,,Mont-Royal,,,2025-02-21T22:30:30,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.56061,45.47448,,,Annulée,2025-02-27T22:14:32
+9000434,Requete,Éclairage existant - Entretien,,,,,,Mont-Royal,,,2025-02-22T03:35:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.68462,45.69121,,,Terminée,2025-02-27T02:28:32
+9000358,Requete,Chaussée glissante,,,,,,L'Île-Bizard - Sainte-Geneviève,,,2025-02-23T05:01:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.81252,45.5189,,,Terminée,2025-02-26T08:23:11
+9000145,Requete,Extermination à l'extérieur - Insectes,,,,,,Anjou,,,2025-02-23T13:42:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.79992,45.41517,,,Terminée,2025-02-26T15:36:04
+9000577,Requete,*Z-Puisard,,,,,,LaSalle,,,2025-02-23T13:57:32,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.70268,45.67575,,,Terminée,2025-02-25T18:28:00
+9000540,Requete,Abattage d'arbre,,,,,,Baie-d'Urfé,,,2025-02-23T17:25:17,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.90103,45.54609,,,Terminée,2025-02-25T01:24:45
+,Information,Recettes diverses,,,,,,,,,2025-02-24T00:18:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-02-24T00:18:12
+9000493,Requete,Sports et loisirs - Activités,,,,,,Montréal-Ouest,,,2025-02-24T00:18:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.74836,45.64038,,,Terminée,2025-02-24T06:13:05
+9000003,Requete,Fermeture d'entrée d'eau,,,,,,Rosemont - La Petite-Patrie,,,2025-02-24T00:27:45,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.79853,45.68716,,,Terminée,2025-02-24T23:54:08
+,Information,Puisard/TH-Couvercle bruyant,,,,,,,,,2025-02-24T08:04:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-24T08:04:49
+,Information,Logement - Inspection,,,,,,,,,2025-02-24T17:04:45,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-24T17:04:45
+9000477,Requete,Permis - Divers,,,,,,Ville de Montréal,,,2025-02-24T21:30:32,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.78894,45.69194,,,Terminée,2025-02-25T19:28:49
+,Information,Débris sur la voie publique,,,,,,,,,2025-02-24T22:22:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-02-24T22:22:46
+9000096,Requete,Occupation du domaine public,,,,,,Le Sud-Ouest,,,2025-02-25T05:07:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.76968,45.64663,,,Terminée,2025-03-03T03:34:08
+9000514,Requete,Installations sportives extérieures - Entretien,,,,,,Beaconsfield,,,2025-02-25T20:29:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.92579,45.68975,,,Terminée,2025-03-02T12:12:54
+9000546,Requete,Signalisation - Neige,,,,,,Saint-Léonard,,,2025-02-26T12:09:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.58706,45.65439,,,Terminée,2025-02-26T12:55:15
+9000348,Requete,SRRR,,,,,,Mont-Royal,,,2025-02-26T19:46:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.50338,45.67563,,,Terminée,2025-02-27T06:16:02
+9000507,Requete,Puisard/TH-Couvercle bruyant,,,,,,Baie-d'Urfé,,,2025-02-27T02:56:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.70349,45.65292,,,Terminée,2025-03-03T06:18:34
+9000264,Requete,Arbre - Divers,,,,,,Dorval,,,2025-02-27T06:58:29,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.70284,45.52475,,,Terminée,2025-03-03T10:08:18
+9000471,Requete,Essouchement,,,,,,Côte-Saint-Luc,,,2025-02-27T21:43:23,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.72942,45.69884,,,Terminée,2025-03-16T02:20:51
+,Information,Info-travaux - Service central,,,,,,,,,2025-02-28T06:05:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-02-28T06:05:15
+,Information,Localisation / Entretien Entrée d'eau,,,,,,,,,2025-02-28T07:00:33,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-02-28T07:00:33
+9000476,Requete,Graffitis - Domaine public,,,,,,Le Plateau-Mont-Royal,,,2025-02-28T11:18:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.67204,45.55348,,,Terminée,2025-02-28T21:55:34
+9000199,Requete,Animaux sauvages - Nuisance,,,,,,Extérieur de Montréal,,,2025-02-28T11:27:58,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.71808,45.40493,,,Terminée,2025-03-07T13:03:24
+,Information,Borne d'incendie - Entretien,,,,,,,,,2025-02-28T15:51:38,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-02-28T15:51:38
+9000042,Plainte,Bac roulant - Matières recyclables,,,,,,Le Plateau-Mont-Royal,,,2025-02-28T17:49:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.88957,45.68168,,,Terminée,2025-03-01T19:26:55
+9000105,Commentaire,Centre de services 311,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-03-01T01:10:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.61946,45.66683,,,Terminée,2025-03-01T07:12:20
+,Information,Dépôt illégal - Déchets,,,,,,,,,2025-03-01T01:44:40,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-01T01:44:40
+,Information,Graffitis - Domaine privé,,,,,,,,,2025-03-01T07:32:43,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-01T07:32:43
+9000414,Requete,Terrain insalubre - Domaine privé,,,,,,Sainte-Anne-de-Bellevue,,,2025-03-02T00:17:30,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.53695,45.40021,,,Terminée,2025-03-02T01:44:27
+,Information,Fuite d'eau,,,,,,,,,2025-03-02T01:23:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-02T01:23:46
+,Information,Mobilier urbain,,,,,,,,,2025-03-02T04:16:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-02T04:16:14
+9000205,Plainte,Encaissement - Oasis,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-03-02T05:03:30,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.59862,45.50709,,,Terminée,2025-03-05T08:00:38
+9000081,Requete,Piste cyclable déneigement,,,,,,Kirkland,,,2025-03-02T09:32:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.86075,45.68244,,,Terminée,2025-03-11T22:05:22
+,Information,Chalet de parc,,,,,,,,,2025-03-02T12:42:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-02T12:42:11
+,Information,Puisard/TH-Couvercle Structure,,,,,,,,,2025-03-02T18:58:05,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-02T18:58:05
+9000508,Commentaire,Bruit,,,,,,Dollard-des-Ormeaux,,,2025-03-02T22:55:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.8903,45.67636,,,Terminée,2025-03-06T17:09:14
+9000396,Requete,Animal mort,,,,,,Le Sud-Ouest,,,2025-03-02T23:30:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.58658,45.42713,,,Terminée,2025-03-03T21:40:10
+9000584,Requete,Bac roulant - Matières recyclables,,,,,,Lachine,,,2025-03-03T07:24:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.61305,45.51968,,,Terminée,2025-03-04T03:57:27
+9000175,Requete,Airbnb,,,,,,L'Île-Bizard - Sainte-Geneviève,,,2025-03-03T09:18:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.91661,45.50558,,,Terminée,2025-03-04T08:26:07
+9000427,Requete,Grand parc - Agrile du frêne,,,,,,LaSalle,,,2025-03-03T21:19:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.54584,45.56411,,,Terminée,2025-03-04T09:57:33
+,Information,Trottoir glissant,,,,,,,,,2025-03-04T01:03:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-04T01:03:53
+,Information,Bureau d'arrondissement - Service à la clientèle,,,,,,,,,2025-03-04T01:22:38,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-04T01:22:38
+9000117,Plainte,"*Bac de recyclage Endommagé, perdu, volé",,,,,,Mont-Royal,,,2025-03-04T11:35:28,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.61488,45.41309,,,Terminée,2025-03-10T07:07:45
+,Information,Stationnement - Études,,,,,,,,,2025-03-04T11:42:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-04T11:42:21
+,Information,*Y-Égout - Divers,,,,,,,,,2025-03-05T06:44:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-05T06:44:23
+,Information,Pavage - Réparation,,,,,,,,,2025-03-05T10:46:00,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-05T10:46:00
+9000268,Requete,Logement - Inspection,,,,,,Westmount,,,2025-03-05T17:08:20,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.92496,45.53364,,,Terminée,2025-03-06T00:00:13
+,Information,Signalisation - Neige,,,,,,,,,2025-03-05T18:48:42,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-05T18:48:42
+9000332,Commentaire,Bac roulant - Matières organiques,,,,,,Montréal-Est,,,2025-03-06T06:31:24,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.61818,45.51867,,,Terminée,2025-03-06T21:22:29
+9000444,Requete,Encaissement - Oasis,,,,,,Baie-d'Urfé,,,2025-03-06T08:52:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.57072,45.49328,,,Terminée,2025-03-06T10:20:45
+9000318,Requete,Abattage d'arbre,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-03-06T12:14:39,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.67855,45.49013,,,Terminée,2025-03-11T13:55:19
+9000203,Requete,Essouchement,,,,,,Pointe-Claire,,,2025-03-06T13:38:56,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.73466,45.69425,,,Terminée,2025-03-11T02:23:09
+9000464,Requete,Bac roulant - Déchets,,,,,,Côte-Saint-Luc,,,2025-03-07T04:09:38,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.68649,45.5115,,,Terminée,2025-03-08T19:26:22
+,Information,Sports et loisirs - Activités,,,,,,,,,2025-03-07T09:26:08,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,,,,,,2025-03-07T09:26:08
+9000115,Requete,Collecte de déchets,,,,,,Senneville,,,2025-03-07T23:56:00,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.74905,45.65958,,,Terminée,2025-03-13T10:45:08
+9000015,Requete,Extermination à l'extérieur - Insectes,,,,,,Verdun,,,2025-03-08T01:19:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.60712,45.69157,,,Prise en charge,2025-03-14T07:32:42
+9000163,Requete,Signalisation cachée par des végétaux,,,,,,Montréal-Nord,,,2025-03-08T04:41:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.67197,45.44722,,,Terminée,2025-03-14T15:22:58
+,Information,Gazon ou herbes hautes - Domaine privé,,,,,,,,,2025-03-08T06:50:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-08T06:50:22
+9000585,Commentaire,Encaissement - Oasis,,,,,,Ville-Marie,,,2025-03-08T09:48:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.61423,45.45484,,,Terminée,2025-03-15T03:36:29
+,Information,Recyclage - Non ramassé,,,,,,,,,2025-03-09T07:45:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-09T07:45:46
+9000274,Plainte,*Y-Égout - Divers,,,,,,Ahuntsic - Cartierville,,,2025-03-09T12:43:30,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.50968,45.62685,,,Terminée,2025-03-21T01:56:20
+,Information,Bac montréalais (67 litres),,,,,,,,,2025-03-09T21:31:34,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-09T21:31:34
+9000158,Commentaire,Entrée d'eau en plomb-Demande de filtre,,,,,,Baie-d'Urfé,,,2025-03-10T15:53:11,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.68994,45.50549,,,Terminée,2025-03-11T16:18:20
+,Information,Signalisation cachée par des végétaux,,,,,,,,,2025-03-10T17:21:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-10T17:21:36
+,Information,Plantation d'arbre,,,,,,,,,2025-03-11T15:11:31,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-11T15:11:31
+9000513,Requete,Bac roulant - Déchets,,,,,,Westmount,,,2025-03-11T15:34:52,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.59053,45.63529,,,Terminée,2025-03-13T03:02:20
+9000313,Requete,Trottoir glissant,,,,,,Westmount,,,2025-03-11T21:20:13,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.93818,45.52241,,,Terminée,2025-03-14T07:57:21
+9000482,Requete,Signalisation non autorisée - Analyse,,,,,,Ahuntsic - Cartierville,,,2025-03-11T22:43:19,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.65149,45.6556,,,Terminée,2025-03-18T13:50:13
+9000201,Requete,Entretien d'édifices municipaux,,,,,,Sainte-Anne-de-Bellevue,,,2025-03-12T00:32:07,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.7759,45.41306,,,Terminée,2025-03-13T12:10:41
+,Information,Mobilier urbain,,,,,,,,,2025-03-12T07:55:06,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-12T07:55:06
+9000134,Requete,Trottoir ou bordure - Réparation,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-03-12T20:22:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.55559,45.63595,,,Terminée,2025-03-13T10:16:58
+9000416,Requete,*Z-Puisard,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-03-12T20:30:35,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,-73.62044,45.69276,,,Terminée,2025-03-13T22:22:19
+9000138,Requete,"Bac de MO - Endommagé, perdu, volé",,,,,,Verdun,,,2025-03-13T00:38:07,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.57991,45.57537,,,Terminée,2025-03-14T09:44:25
+,Information,Puisard/TH-Première intervention,,,,,,,,,2025-03-13T01:01:10,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-13T01:01:10
+9000139,Requete,Collecte de résidus verts,,,,,,Saint-Laurent,,,2025-03-14T03:11:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.66407,45.5943,,,Terminée,2025-03-16T14:32:01
+,Information,Collecte d'arbres de Noël,,,,,,,,,2025-03-14T05:02:13,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-14T05:02:13
+,Information,Éclairage existant - Entretien,,,,,,,,,2025-03-14T07:56:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-14T07:56:18
+9000299,Requete,Déchets - Non ramassés,,,,,,Lachine,,,2025-03-14T10:32:46,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5638,45.59612,,,Terminée,2025-03-17T21:30:01
+9000202,Requete,Voirie - Divers,,,,,,Le Plateau-Mont-Royal,,,2025-03-14T11:42:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.61917,45.63145,,,Terminée,2025-03-17T16:46:43
+9000524,Requete,Encaissement - Urbanisme et Permis,,,,,,Beaconsfield,,,2025-03-14T19:25:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.5233,45.55417,,,Terminée,2025-03-17T23:20:00
+9000552,Requete,Borne d'incendie - Entretien,,,,,,Sainte-Anne-de-Bellevue,,,2025-03-15T01:49:09,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT B,-73.94703,45.66615,,,Terminée,2025-03-16T08:17:14
+9000455,Requete,Bruit,,,,,,Kirkland,,,2025-03-15T02:30:09,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.94669,45.57535,,,Terminée,2025-03-17T07:26:38
+9000248,Requete,Grand parc - Agrile du frêne,,,,,,Verdun,,,2025-03-15T04:07:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.86348,45.58302,,,Terminée,2025-03-19T14:34:22
+9000005,Requete,Horticulture - Entretien,,,,,,Saint-Laurent,,,2025-03-15T12:05:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.50665,45.63192,,,Terminée,2025-03-15T17:17:19
+,Information,Distribution au comptoir du bac montréalais (67 litres),,,,,,,,,2025-03-15T19:16:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-15T19:16:02
+9000168,Requete,Gazon - Réparation,,,,,,Montréal-Est,,,2025-03-15T19:53:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.53548,45.40562,,,Terminée,2025-03-19T21:27:06
+9000074,Commentaire,IRP - Fermeture de rue,,,,,,Mont-Royal,,,2025-03-15T20:42:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.61941,45.56147,,,Terminée,2025-03-25T01:30:50
+9000316,Requete,Collecte d'arbres de Noël,,,,,,Ville-Marie,,,2025-03-15T22:20:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.7321,45.52633,,,Terminée,2025-03-16T11:30:48
+,Information,Encaissement - Oasis,,,,,,,,,2025-03-16T01:30:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-16T01:30:57
+9000126,Requete,Parc - Propreté,,,,,,Verdun,,,2025-03-16T06:47:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.54549,45.60005,,,Terminée,2025-03-17T03:52:53
+9000213,Requete,Mobilier urbain,,,,,,Montréal-Ouest,,,2025-03-16T08:13:50,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.69174,45.62893,,,Terminée,2025-03-17T17:36:26
+9000129,Requete,Installations sportives extérieures - Entretien,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-03-16T16:48:01,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.57648,45.40658,,,Terminée,2025-03-17T18:03:27
+9000368,Requete,Info-travaux - Service central,,,,,,Dorval,,,2025-03-16T22:21:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.89061,45.68018,,,Terminée,2025-03-16T23:13:51
+,Information,Gazon ou mauvaises herbes - Domaine public,,,,,,,,,2025-03-17T11:11:24,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-17T11:11:24
+,Information,Extermination à l'extérieur - Insectes,,,,,,,,,2025-03-17T19:29:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-17T19:29:50
+,Information,Balai mécanique,,,,,,,,,2025-03-18T20:35:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-18T20:35:18
+,Information,"Bac de MO - Endommagé, perdu, volé",,,,,,,,,2025-03-19T04:19:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-19T04:19:55
+9000354,Requete,Contrôle animalier,,,,,,Côte-Saint-Luc,,,2025-03-19T05:29:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.89123,45.56419,,,Terminée,2025-03-24T12:22:22
+9000580,Requete,Puisard/TH-Couvercle Abs./Déplacé,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-03-20T10:34:24,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.89735,45.50199,,,Terminée,2025-03-20T15:59:00
+9000529,Requete,Élagage,,,,,,LaSalle,,,2025-03-20T12:51:51,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.68648,45.62679,,,Terminée,2025-03-24T08:35:28
+9000261,Requete,Trottoir glissant,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-03-20T17:43:19,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.52888,45.54324,,,Terminée,2025-03-21T08:25:53
+,Information,"Bac de recyclage -Endommagé, perdu, volé",,,,,,,,,2025-03-20T21:51:21,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,,,,,,2025-03-20T21:51:21
+9000143,Requete,Grand parc,,,,,,Dorval,,,2025-03-21T05:57:28,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.64144,45.42981,,,Terminée,2025-03-30T06:27:15
+9000478,Requete,Bureau d'arrondissement - Service à la clientèle,,,,,,Saint-Léonard,,,2025-03-21T13:36:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.64777,45.40082,,,Terminée,2025-03-23T12:46:36
+9000254,Requete,Maladie ou insectes - Arbre,,,,,,Outremont,,,2025-03-22T06:07:26,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.52924,45.52207,,,Prise en charge,2025-04-02T16:38:08
+,Information,Feux de circulation - Entretien,,,,,,,,,2025-03-22T11:26:29,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-22T11:26:29
+9000073,Requete,Puisard/TH-Couvercle Structure,,,,,,Anjou,,,2025-03-22T13:25:28,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.60548,45.65702,,,Terminée,2025-03-24T04:39:45
+,Information,Puisard/TH-Couvercle bruyant,,,,,,,,,2025-03-23T07:39:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-23T07:39:27
+9000078,Requete,Collecte de résidus alimentaires,,,,,,Dollard-des-Ormeaux,,,2025-03-23T20:38:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.91912,45.46727,,,Terminée,2025-04-20T17:38:54
+,Information,Panneau de signalisation entretien prioritaire,,,,,,,,,2025-03-23T21:27:00,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-23T21:27:00
+9000002,Requete,Bac roulant - Matières organiques,,,,,,Extérieur de Montréal,,,2025-03-23T22:17:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.74786,45.52586,,,Terminée,2025-03-26T09:36:45
+,Information,Encaissement - Urbanisme et Permis,,,,,,,,,2025-03-24T03:21:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-24T03:21:27
+,Information,Permis de construction - rénovation,,,,,,,,,2025-03-24T03:57:56,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,,,,,,2025-03-24T03:57:56
+,Information,Permis de construction - rénovation,,,,,,,,,2025-03-24T05:04:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-24T05:04:12
+9000527,Requete,Autre - Occupation temporaire du domaine public,,,,,,Montréal-Nord,,,2025-03-24T08:57:33,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.62741,45.40713,,,Terminée,2025-03-24T14:20:55
+,Information,Gazon - Réparation,,,,,,,,,2025-03-24T14:59:29,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,,,,,,2025-03-24T14:59:29
+,Information,Installations sportives extérieures - Entretien,,,,,,,,,2025-03-25T07:04:51,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-25T07:04:51
+,Information,Encaissement - Urbanisme et Permis,,,,,,,,,2025-03-25T11:32:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-25T11:32:33
+,Information,Feux de circulation - Entretien,,,,,,,,,2025-03-26T06:27:13,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT B,,,,,,2025-03-26T06:27:13
+9000573,Requete,Grand parc,,,,,,Kirkland,,,2025-03-26T13:00:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.71555,45.58419,,,Terminée,2025-03-30T09:49:28
+9000417,Commentaire,Stationnement - Études,,,,,,Dollard-des-Ormeaux,,,2025-03-26T19:57:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.68497,45.46697,,,Terminée,2025-03-29T07:23:20
+9000189,Requete,"Bac de recyclage -Endommagé, perdu, volé",,,,,,Montréal-Ouest,,,2025-03-26T23:42:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.84237,45.4702,,,Terminée,2025-03-31T04:12:39
+,Information,Aménagement de parc,,,,,,,,,2025-03-27T07:51:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-27T07:51:14
+,Information,Bac roulant,,,,,,,,,2025-03-27T11:58:32,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-27T11:58:32
+9000128,Plainte,IRP - Fermeture de rue,,,,,,Pointe-Claire,,,2025-03-27T18:36:35,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.86035,45.65359,,,Prise en charge,2025-03-31T07:00:27
+9000363,Requete,Feux de circulation - Entretien,,,,,,Hampstead,,,2025-03-27T21:39:29,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.75678,45.50546,,,Terminée,2025-03-30T13:46:42
+,Information,Pression Faible/Forte,,,,,,,,,2025-03-27T23:13:45,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-03-27T23:13:45
+,Information,Déchets - Non ramassés,,,,,,,,,2025-03-27T23:27:05,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT B,,,,,,2025-03-27T23:27:05
+,Information,Encaissement - Oasis,,,,,,,,,2025-03-28T14:06:28,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,,,,,,2025-03-28T14:06:28
+9000267,Requete,Panneau de signalisation entretien prioritaire,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-03-28T17:59:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.88257,45.57181,,,Terminée,2025-04-04T17:53:33
+,Information,Sports et loisirs - Activités,,,,,,,,,2025-03-29T02:20:04,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,,,,,,2025-03-29T02:20:04
+,Information,Signalisation non autorisée - Ramassage,,,,,,,,,2025-03-29T04:03:00,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-29T04:03:00
+,Information,Mobilier urbain,,,,,,,,,2025-03-29T12:09:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-29T12:09:44
+9000088,Requete,Installations sportives extérieures - Entretien,,,,,,Pierrefonds - Roxboro,,,2025-03-29T12:53:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.79033,45.54626,,,Terminée,2025-04-04T05:56:27
+,Information,Trottoir ou bordure - Réparation,,,,,,,,,2025-03-29T15:09:06,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-29T15:09:06
+9000155,Requete,Extermination à l'extérieur - Insectes,,,,,,Montréal-Est,,,2025-03-29T16:23:54,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,-73.8353,45.49376,,,Terminée,2025-03-29T23:35:32
+,Information,Collecte des matières organiques,,,,,,,,,2025-03-29T20:57:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-29T20:57:14
+9000395,Requete,Permis de construction - rénovation,,,,,,Montréal-Nord,,,2025-03-29T22:00:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.74769,45.4317,,,Terminée,2025-04-01T13:16:34
+9000231,Requete,Subvention - Habitation - Service central,,,,,,Montréal-Nord,,,2025-03-30T01:40:07,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.62674,45.49377,,,Terminée,2025-03-30T18:05:52
+9000093,Requete,Élagage,,,,,,Extérieur de Montréal,,,2025-03-30T02:36:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.63943,45.68526,,,Terminée,2025-03-30T11:46:25
+9000259,Requete,Prise de rendez-vous,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-03-30T05:25:12,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,-73.80119,45.64264,,,Terminée,2025-04-01T02:51:46
+9000504,Commentaire,Arbre - Divers,,,,,,Montréal-Est,,,2025-03-30T19:34:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.73268,45.65164,,,Terminée,2025-04-03T19:31:49
+,Information,Feux de circulation - Entretien,,,,,,,,,2025-03-30T23:45:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-30T23:45:55
+,Information,Pavage - Réparation,,,,,,,,,2025-03-31T00:31:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-03-31T00:31:42
+9000077,Requete,Signalisation cachée par des végétaux,,,,,,Hampstead,,,2025-03-31T15:40:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.52196,45.48348,,,Terminée,2025-04-01T21:18:55
+9000176,Requete,Panier de parc à vider,,,,,,Lachine,,,2025-03-31T15:52:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.72182,45.5845,,,Terminée,2025-04-12T00:38:29
+,Information,Branche tombée,,,,,,,,,2025-03-31T17:16:39,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-03-31T17:16:39
+9000177,Commentaire,Dépôt illégal - Déchets,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-03-31T20:23:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.73597,45.49646,,,Refusée,2025-04-03T09:26:10
+9000275,Requete,Installations sportives extérieures - Entretien,,,,,,Ville-Marie,,,2025-03-31T21:45:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.55616,45.45654,,,Terminée,2025-04-02T04:20:48
+9000465,Requete,Info-travaux - Service central,,,,,,Hampstead,,,2025-04-01T01:16:52,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.7641,45.55895,,,Terminée,2025-04-03T03:15:23
+9000140,Requete,Puisard/TH-Couvercle Abs./Déplacé,,,,,,Baie-d'Urfé,,,2025-04-01T03:38:36,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.89775,45.69878,,,Terminée,2025-04-09T22:08:39
+,Information,Fermeture d'entrée d'eau,,,,,,,,,2025-04-01T08:14:14,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,,,,,,2025-04-01T08:14:14
+9000121,Requete,*Z-Puisard,,,,,,Extérieur de Montréal,,,2025-04-02T03:59:05,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.8075,45.514,,,Terminée,2025-04-03T08:39:54
+9000108,Requete,Signalisation - Circulation - Études,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-04-02T06:24:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.7698,45.59878,,,Terminée,2025-04-05T19:35:25
+,Information,Bruit,,,,,,,,,2025-04-02T10:13:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-02T10:13:04
+9000271,Requete,Arbre - Divers,,,,,,Mont-Royal,,,2025-04-02T16:00:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5489,45.51234,,,Prise en charge,2025-04-05T18:45:21
+9000255,Requete,Panier de parc à vider,,,,,,Lachine,,,2025-04-03T08:55:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.8455,45.59569,,,Terminée,2025-04-03T13:18:42
+,Information,Graffitis - Domaine public,,,,,,,,,2025-04-04T00:40:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-04T00:40:16
+9000324,Requete,Entrée d'eau en plomb-Autre demande,,,,,,Extérieur de Montréal,,,2025-04-04T01:23:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.53852,45.57815,,,Terminée,2025-04-14T10:11:25
+,Information,Signalisation - Circulation - Études,,,,,,,,,2025-04-04T07:42:53,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,,,,,,2025-04-04T07:42:53
+,Information,Installations sportives intérieures - Entretien,,,,,,,,,2025-04-04T13:57:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-04T13:57:18
+9000570,Requete,Travaux Élagage,,,,,,Le Sud-Ouest,,,2025-04-04T22:29:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.74903,45.62434,,,Terminée,2025-04-05T09:10:59
+,Information,Sports et loisirs - Activités,,,,,,,,,2025-04-05T01:11:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-05T01:11:40
+9000071,Requete,Info-travaux - Arrondissement,,,,,,Beaconsfield,,,2025-04-05T02:23:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.91374,45.66791,,,Terminée,2025-04-06T01:12:50
+,Information,Balai mécanique,,,,,,,,,2025-04-05T05:50:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-05T05:50:18
+,Information,Balai mécanique,,,,,,,,,2025-04-05T11:48:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-05T11:48:52
+9000488,Requete,Nettoyage du domaine public,,,,,,Ville de Montréal,,,2025-04-05T18:49:01,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.69051,45.63026,,,Terminée,2025-04-06T21:58:37
+9000091,Requete,Trottoir ou bordure - Réparation,,,,,,Dorval,,,2025-04-06T07:23:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.71109,45.54198,,,Terminée,2025-04-07T03:27:58
+,Information,Recettes diverses,,,,,,,,,2025-04-06T11:36:31,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-06T11:36:31
+,Information,Déchets - Non ramassés,,,,,,,,,2025-04-06T19:13:38,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,,,,,,2025-04-06T19:13:38
+,Information,Gazon ou herbes hautes - Domaine privé,,,,,,,,,2025-04-07T04:39:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-07T04:39:22
+9000282,Requete,Installations sportives extérieures - Entretien,,,,,,Montréal-Nord,,,2025-04-07T05:45:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.86725,45.48997,,,Terminée,2025-04-08T20:31:32
+,Information,"Bac de recyclage -Endommagé, perdu, volé",,,,,,,,,2025-04-07T08:23:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-07T08:23:23
+9000235,Commentaire,Entretien d'édifices municipaux,,,,,,Dollard-des-Ormeaux,,,2025-04-07T13:54:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.82339,45.4146,,,Prise en charge,2025-04-08T07:21:20
+9000494,Requete,Bureau d'arrondissement - Service à la clientèle,,,,,,Mont-Royal,,,2025-04-07T18:58:26,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.70291,45.41075,,,Terminée,2025-04-08T02:46:17
+9000323,Requete,"Bac de déchets - Endommagé, perdu, volé",,,,,,Hampstead,,,2025-04-07T22:55:17,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.50418,45.42219,,,Terminée,2025-04-09T14:31:51
+9000224,Requete,Branche tombée,,,,,,Beaconsfield,,,2025-04-08T15:30:54,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.84854,45.68042,,,Terminée,2025-04-09T04:28:07
+9000239,Requete,Élagage,,,,,,Côte-Saint-Luc,,,2025-04-08T22:00:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.78548,45.56735,,,Prise en charge,2025-04-10T10:03:08
+9000473,Requete,Distribution de sacs,,,,,,Extérieur de Montréal,,,2025-04-08T23:45:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.68273,45.58694,,,Terminée,2025-04-09T21:02:01
+9000017,Requete,Ouverture d'entrée d'eau,,,,,,Ahuntsic - Cartierville,,,2025-04-09T13:52:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.73013,45.57968,,,Prise en charge,2025-04-17T05:57:26
+,Information,IRP - Fermeture de rue,,,,,,,,,2025-04-09T13:58:05,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,,,,,,2025-04-09T13:58:05
+,Information,Fuite d'eau,,,,,,,,,2025-04-09T17:00:10,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-09T17:00:10
+,Information,IRP - Fermeture de rue,,,,,,,,,2025-04-09T23:26:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-09T23:26:23
+9000172,Requete,Taxes foncières,,,,,,Montréal-Nord,,,2025-04-10T03:01:28,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.8841,45.47088,,,Terminée,2025-04-19T15:39:16
+9000589,Requete,Danger potentiel - Arbre,,,,,,Extérieur de Montréal,,,2025-04-10T06:03:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.79372,45.40977,,,Terminée,2025-04-11T21:40:15
+,Information,"Bac de déchets - Endommagé, perdu, volé",,,,,,,,,2025-04-10T16:05:21,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-10T16:05:21
+,Information,Contrôle animalier,,,,,,,,,2025-04-10T20:08:28,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-10T20:08:28
+9000023,Requete,Pavage - Réparation,,,,,,Saint-Laurent,,,2025-04-11T12:04:41,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.63147,45.40216,,,Terminée,2025-04-13T22:12:02
+,Information,"Bac de déchets - Endommagé, perdu, volé",,,,,,,,,2025-04-11T18:14:20,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,,,,,,2025-04-11T18:14:20
+9000057,Requete,Permis - Divers,,,,,,Côte-Saint-Luc,,,2025-04-11T23:00:15,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.65148,45.58695,,,Terminée,2025-04-20T21:05:38
+9000500,Requete,Puisard/TH-Première intervention,,,,,,Mont-Royal,,,2025-04-12T08:37:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.67512,45.43209,,,Terminée,2025-04-16T03:28:34
+9000214,Requete,Graffitis haineux,,,,,,Pierrefonds - Roxboro,,,2025-04-13T19:27:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.77586,45.54971,,,Prise en charge,2025-04-13T21:21:07
+9000297,Requete,Graffitis - Domaine privé,,,,,,Montréal-Est,,,2025-04-14T08:17:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5406,45.64185,,,Prise en charge,2025-04-14T09:32:04
+,Information,Trottoir ou bordure - Réparation,,,,,,,,,2025-04-14T14:08:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-14T14:08:23
+9000095,Requete,Débris sur la voie publique,,,,,,Senneville,,,2025-04-14T17:14:59,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.94448,45.43078,,,Terminée,2025-04-23T08:53:53
+9000569,Requete,Graffitis - Domaine privé,,,,,,Sainte-Anne-de-Bellevue,,,2025-04-15T02:25:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.69841,45.45362,,,Terminée,2025-04-15T18:49:45
+9000055,Requete,Recyclage - Non ramassé,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-04-15T02:56:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.75445,45.43252,,,Terminée,2025-04-27T10:41:01
+9000237,Requete,Arbre - Divers,,,,,,Dorval,,,2025-04-15T05:09:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.92698,45.41357,,,Terminée,2025-04-19T13:04:43
+9000334,Requete,Animaux sauvages - Nuisance,,,,,,Ville de Montréal,,,2025-04-15T06:05:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.80897,45.68977,,,Terminée,2025-04-21T05:00:46
+9000041,Requete,Gazon ou mauvaises herbes - Domaine public,,,,,,Outremont,,,2025-04-15T09:33:28,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.70555,45.53146,,,Terminée,2025-04-16T18:46:13
+,Information,IRP - Fermeture de rue,,,,,,,,,2025-04-15T10:55:38,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-15T10:55:38
+,Information,Gazon - Réparation,,,,,,,,,2025-04-15T13:18:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-15T13:18:14
+9000148,Requete,Collecte de résidus verts,,,,,,Saint-Léonard,,,2025-04-15T21:35:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.9429,45.57666,,,Terminée,2025-04-20T13:56:51
+,Information,Maladie ou insectes - Arbre,,,,,,,,,2025-04-15T23:12:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-15T23:12:12
+9000295,Commentaire,Collecte des encombrants,,,,,,Ahuntsic - Cartierville,,,2025-04-16T06:32:27,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,-73.57085,45.52372,,,Annulée,2025-04-19T13:58:34
+9000407,Plainte,Horticulture - Divers,,,,,,Westmount,,,2025-04-16T13:37:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.8283,45.49648,,,Terminée,2025-04-18T13:21:25
+,Information,Nid-de-poule,,,,,,,,,2025-04-16T17:23:41,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,,,,,,2025-04-16T17:23:41
+,Information,Bac roulant - Déchets,,,,,,,,,2025-04-17T00:39:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-17T00:39:22
+,Information,Fermeture d'entrée d'eau,,,,,,,,,2025-04-17T19:10:20,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-17T19:10:20
+,Information,Bac roulant,,,,,,,,,2025-04-17T20:42:06,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-17T20:42:06
+9000406,Requete,Installations sportives intérieures - Entretien,,,,,,Ville de Montréal,,,2025-04-17T22:23:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.50266,45.47474,,,Terminée,2025-04-21T00:29:10
+9000114,Requete,Retour DDS,,,,,,Ville-Marie,,,2025-04-18T01:04:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.56551,45.6318,,,Terminée,2025-04-24T00:44:34
+,Information,Puisard/TH-Couvercle Structure,,,,,,,,,2025-04-18T10:37:07,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-18T10:37:07
+9000534,Requete,Dépôt illégal - Déchets,,,,,,Lachine,,,2025-04-18T11:36:34,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.61327,45.49141,,,Terminée,2025-04-19T23:40:55
+9000435,Requete,Entrée d'eau en plomb-Autre demande,,,,,,Saint-Léonard,,,2025-04-18T11:58:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.91447,45.54288,,,Terminée,2025-04-26T18:17:53
+9000518,Requete,"*Bac de déchets Endommagé, perdu, volé",,,,,,Montréal-Nord,,,2025-04-19T01:56:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.53212,45.41198,,,Terminée,2025-04-22T18:59:14
+9000285,Requete,"*Bac de déchets Endommagé, perdu, volé",,,,,,Montréal-Ouest,,,2025-04-19T05:08:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.90839,45.65414,,,Terminée,2025-04-19T11:04:30
+,Information,Extermination à l'extérieur - Insectes,,,,,,,,,2025-04-19T05:41:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-19T05:41:57
+9000597,Requete,Bac roulant - Résidus alimentaires,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-04-19T06:05:55,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.65756,45.57306,,,Terminée,2025-04-25T07:33:05
+,Information,Clôture et haie privée,,,,,,,,,2025-04-20T01:35:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-20T01:35:04
+,Information,Info-travaux - Service central,,,,,,,,,2025-04-20T02:15:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-20T02:15:22
+,Information,Grand parc - Agrile du frêne,,,,,,,,,2025-04-20T04:39:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-20T04:39:35
+,Information,Travaux Élagage,,,,,,,,,2025-04-20T06:17:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-20T06:17:46
+9000304,Requete,Mesure d'apaisement - Circulation,,,,,,Kirkland,,,2025-04-20T10:08:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.81533,45.67866,,,Prise en charge,2025-04-23T01:49:21
+,Information,*Y-Eau - Divers,,,,,,,,,2025-04-20T12:14:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-20T12:14:08
+9000080,Requete,"*Bac de déchets Endommagé, perdu, volé",,,,,,Le Sud-Ouest,,,2025-04-20T12:17:19,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.87631,45.63334,,,Terminée,2025-04-23T07:34:41
+9000489,Commentaire,Essouchement,,,,,,Le Plateau-Mont-Royal,,,2025-04-20T17:08:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.62301,45.52985,,,Terminée,2025-04-24T07:58:23
+9000539,Requete,Pression Faible/Forte,,,,,,Saint-Laurent,,,2025-04-21T01:46:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.66162,45.61366,,,Terminée,2025-04-21T22:06:52
+,Information,Feux de circulation - Entretien,,,,,,,,,2025-04-21T10:00:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-21T10:00:19
+9000060,Requete,Collecte de déchets,,,,,,Beaconsfield,,,2025-04-21T12:13:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.75103,45.5395,,,Terminée,2025-04-23T04:40:51
+,Information,Opération déneigement,,,,,,,,,2025-04-21T14:52:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-21T14:52:47
+9000452,Requete,Collecte des matières organiques,,,,,,Mont-Royal,,,2025-04-22T02:54:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.56092,45.55398,,,Terminée,2025-04-22T19:35:25
+9000222,Plainte,Info-travaux - Service central,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-04-22T15:13:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.59888,45.66339,,,Terminée,2025-04-24T19:40:53
+9000468,Requete,Trottoir glissant,,,,,,Kirkland,,,2025-04-22T21:39:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.73517,45.52871,,,Terminée,2025-04-25T21:55:19
+,Information,Distribution de sacs,,,,,,,,,2025-04-23T09:52:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-23T09:52:23
+9000537,Requete,Danger potentiel - Arbre,,,,,,LaSalle,,,2025-04-23T17:46:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.807,45.67004,,,Terminée,2025-04-24T01:21:40
+9000591,Requete,Recyclage - Non ramassé,,,,,,Sainte-Anne-de-Bellevue,,,2025-04-23T19:41:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.79561,45.68756,,,Terminée,2025-04-24T15:11:00
+,Information,Signalisation - Neige,,,,,,,,,2025-04-24T00:06:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-24T00:06:33
+,Information,Puisard/TH-Couvercle Structure,,,,,,,,,2025-04-24T04:04:26,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-24T04:04:26
+,Information,Branche tombée,,,,,,,,,2025-04-24T21:07:31,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-24T21:07:31
+9000451,Requete,Recyclage - Non ramassé,,,,,,Anjou,,,2025-04-24T23:03:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.87669,45.51597,,,Terminée,2025-04-25T05:52:52
+,Information,*Legacy activity,,,,,,,,,2025-04-25T02:46:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-25T02:46:54
+,Information,Feux de circulation - Entretien,,,,,,,,,2025-04-25T09:09:46,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-25T09:09:46
+,Information,Signalisation - Circulation - Études,,,,,,,,,2025-04-25T23:22:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-25T23:22:33
+,Information,Trottoir glissant,,,,,,,,,2025-04-26T01:07:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-26T01:07:54
+,Information,Parc - Divers,,,,,,,,,2025-04-26T17:28:32,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-26T17:28:32
+9000519,Commentaire,Marquage de la chaussée - Existant,,,,,,LaSalle,,,2025-04-26T21:39:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.80696,45.63521,,,Terminée,2025-04-29T07:10:55
+,Information,IRP - Police,,,,,,,,,2025-04-27T00:38:21,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,,,,,,2025-04-27T00:38:21
+9000566,Requete,Changement d'adresse - Taxes foncières,,,,,,Ville de Montréal,,,2025-04-27T04:14:39,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.94676,45.43535,,,Terminée,2025-05-01T20:24:47
+,Information,Panier de rue à vider,,,,,,,,,2025-04-27T09:12:30,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,,,,,,2025-04-27T09:12:30
+,Information,Puisard/TH-Refoulement/Débordement/Blocage,,,,,,,,,2025-04-27T09:56:31,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-27T09:56:31
+,Information,Centre de services 311,,,,,,,,,2025-04-27T11:20:05,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-27T11:20:05
+9000431,Requete,Logement - Inspection,,,,,,Sainte-Anne-de-Bellevue,,,2025-04-27T13:12:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.81124,45.65313,,,Terminée,2025-05-08T20:59:26
+9000106,Requete,Bac roulant - Résidus alimentaires,,,,,,Pierrefonds - Roxboro,,,2025-04-28T05:30:34,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.65682,45.54115,,,Terminée,2025-04-30T19:19:44
+9000289,Requete,"*Bac de recyclage Endommagé, perdu, volé",,,,,,Pointe-Claire,,,2025-04-28T08:42:55,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.78833,45.5601,,,Terminée,2025-04-29T08:40:26
+,Information,Trottoir ou bordure - Réparation,,,,,,,,,2025-04-28T20:29:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-04-28T20:29:03
+9000132,Requete,Changement d'adresse - Taxes foncières,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-04-28T21:07:40,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.54347,45.58847,,,Terminée,2025-05-03T02:33:55
+9000153,Requete,Signalisation cachée par des végétaux,,,,,,Pointe-Claire,,,2025-04-29T02:52:17,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.75641,45.55167,,,Acceptée,2025-05-01T09:19:06
+,Information,Recettes diverses,,,,,,,,,2025-04-29T19:33:15,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-04-29T19:33:15
+,Information,Maladie ou insectes - Arbre,,,,,,,,,2025-04-30T05:36:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-04-30T05:36:54
+9000210,Requete,Terrain insalubre - Domaine privé,,,,,,Westmount,,,2025-04-30T09:24:56,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,-73.64427,45.64033,,,Terminée,2025-05-01T22:56:38
+9000347,Requete,Logement - Inspection,,,,,,Extérieur de Montréal,,,2025-04-30T15:28:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.50945,45.45051,,,Terminée,2025-05-02T22:11:03
+,Information,Bureau d'arrondissement - Service à la clientèle,,,,,,,,,2025-05-01T05:34:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-01T05:34:18
+,Information,Fermeture d'entrée d'eau,,,,,,,,,2025-05-02T11:06:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-02T11:06:40
+9000470,Requete,Travaux Élagage,,,,,,Baie-d'Urfé,,,2025-05-02T16:34:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.57927,45.45011,,,Terminée,2025-05-04T03:24:16
+,Information,Permis - Divers,,,,,,,,,2025-05-04T01:40:06,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-04T01:40:06
+9000310,Plainte,Recettes diverses,,,,,,Montréal-Est,,,2025-05-04T03:13:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.68636,45.45572,,,Terminée,2025-05-12T15:10:37
+9000045,Requete,"Bac de déchets - Endommagé, perdu, volé",,,,,,Ville-Marie,,,2025-05-04T03:45:47,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.7999,45.41323,,,Terminée,2025-05-05T19:25:43
+9000226,Requete,Marquage de la chaussée - Existant,,,,,,Outremont,,,2025-05-04T07:34:49,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.68871,45.57754,,,Terminée,2025-05-06T09:51:30
+,Information,Gazon ou herbes hautes - Domaine privé,,,,,,,,,2025-05-05T01:54:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-05T01:54:53
+,Information,Déchets - Non ramassés,,,,,,,,,2025-05-05T03:56:41,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-05T03:56:41
+,Information,Plantation d'arbre,,,,,,,,,2025-05-05T05:39:20,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-05T05:39:20
+,Information,Graffitis haineux,,,,,,,,,2025-05-05T09:07:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-05T09:07:12
+9000433,Requete,Installations sportives extérieures - Entretien,,,,,,Montréal-Ouest,,,2025-05-05T15:18:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.84819,45.53952,,,Terminée,2025-05-05T18:36:00
+9000492,Requete,IRP - Police,,,,,,Senneville,,,2025-05-05T22:27:19,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.8011,45.49619,,,Terminée,2025-05-06T04:03:28
+9000481,Plainte,Trottoir ou bordure - Réparation,,,,,,Pierrefonds - Roxboro,,,2025-05-06T02:49:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.56649,45.66224,,,Terminée,2025-05-06T10:23:51
+,Information,Éclairage existant - Entretien,,,,,,,,,2025-05-06T05:29:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-06T05:29:08
+,Information,Maladie ou insectes - Arbre,,,,,,,,,2025-05-06T08:29:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-06T08:29:18
+9000446,Requete,Puisard/TH-Couvercle Abs./Déplacé,,,,,,Dorval,,,2025-05-06T08:30:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.71813,45.64631,,,Terminée,2025-05-08T12:49:34
+,Information,Collecte des encombrants,,,,,,,,,2025-05-06T12:09:56,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-06T12:09:56
+,Information,Manque d'eau,,,,,,,,,2025-05-06T15:14:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-06T15:14:16
+9000181,Requete,Installations sportives intérieures - Entretien,,,,,,Montréal-Nord,,,2025-05-06T16:39:41,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.68777,45.50001,,,Terminée,2025-05-12T10:00:35
+9000104,Requete,Parc - Propreté,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-05-06T18:11:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.73909,45.53175,,,Terminée,2025-05-11T11:28:11
+9000079,Requete,Distribution au comptoir du bac montréalais (67 litres),,,,,,Saint-Léonard,,,2025-05-07T13:23:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.64874,45.43787,,,Terminée,2025-05-10T11:18:58
+,Information,Puisard/TH-Couvercle Abs./Déplacé,,,,,,,,,2025-05-08T02:24:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-08T02:24:21
+,Information,Bac montréalais (67 litres),,,,,,,,,2025-05-08T07:16:31,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-08T07:16:31
+9000206,Requete,Grand parc,,,,,,Hampstead,,,2025-05-08T07:55:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.86593,45.50171,,,Terminée,2025-05-12T09:50:26
+,Information,Distribution au comptoir du bac montréalais (67 litres),,,,,,,,,2025-05-08T08:41:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-08T08:41:53
+9000038,Requete,Recyclage - Non ramassé,,,,,,Verdun,,,2025-05-08T15:34:51,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.64774,45.51874,,,Terminée,2025-05-09T18:44:07
+9000161,Requete,Localisation / Entretien Entrée d'eau,,,,,,Côte-Saint-Luc,,,2025-05-08T17:42:56,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.86837,45.50531,,,Terminée,2025-05-09T20:19:34
+9000209,Requete,Pression Faible/Forte,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-05-09T08:06:24,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.53978,45.61804,,,Terminée,2025-05-10T15:17:40
+,Information,Panier de rue à vider,,,,,,,,,2025-05-09T14:48:00,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT B,,,,,,2025-05-09T14:48:00
+9000521,Requete,Bruit,,,,,,Ahuntsic - Cartierville,,,2025-05-09T19:21:45,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.7943,45.43442,,,Terminée,2025-05-26T21:16:13
+,Information,Fuite d'eau,,,,,,,,,2025-05-10T02:47:44,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-10T02:47:44
+9000166,Requete,Terrain insalubre - Domaine privé,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-05-10T13:03:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.81975,45.62925,,,Terminée,2025-05-19T06:19:08
+,Information,Clôture et haie privée,,,,,,,,,2025-05-11T02:32:26,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-11T02:32:26
+9000184,Requete,Horticulture - Entretien,,,,,,Senneville,,,2025-05-11T04:33:05,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.50001,45.4576,,,Terminée,2025-05-11T21:54:23
+,Information,Clôture et haie privée,,,,,,,,,2025-05-11T17:18:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-11T17:18:21
+,Information,Nid-de-poule,,,,,,,,,2025-05-11T18:06:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-11T18:06:22
+9000164,Requete,Entrée d'eau en plomb-Demande de filtre,,,,,,Rosemont - La Petite-Patrie,,,2025-05-11T20:55:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.89878,45.62648,,,Terminée,2025-05-13T11:25:24
+9000437,Requete,Clôture et haie privée,,,,,,Rosemont - La Petite-Patrie,,,2025-05-12T13:32:29,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,-73.89322,45.64254,,,Annulée,2025-05-13T02:42:41
+9000191,Plainte,Itinérance et cohabitation sociale,,,,,,Mont-Royal,,,2025-05-12T17:08:20,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.5824,45.68988,,,Terminée,2025-05-14T19:27:54
+9000360,Requete,Grand parc - Agrile du frêne,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-05-13T00:56:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.84697,45.54331,,,Acceptée,2025-05-14T16:27:26
+,Information,Opération déneigement,,,,,,,,,2025-05-13T02:37:23,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-13T02:37:23
+9000523,Requete,Signalisation non autorisée - Analyse,,,,,,Anjou,,,2025-05-13T12:55:11,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,-73.58005,45.6734,,,Terminée,2025-05-17T09:36:10
+,Information,Arbre - Divers,,,,,,,,,2025-05-13T13:45:14,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,,,,,,2025-05-13T13:45:14
+,Information,Puisard/TH-Refoulement/Débordement/Blocage,,,,,,,,,2025-05-13T17:33:46,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-13T17:33:46
+9000457,Requete,Graffitis - Domaine privé,,,,,,Baie-d'Urfé,,,2025-05-13T21:35:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.71722,45.45651,,,Terminée,2025-05-14T20:56:16
+9000593,Requete,Graffitis - Domaine public,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-05-14T05:02:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.51838,45.44375,,,Terminée,2025-05-20T00:44:00
+,Information,Horticulture - Divers,,,,,,,,,2025-05-14T06:28:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-14T06:28:27
+9000590,Requete,Élagage,,,,,,Ahuntsic - Cartierville,,,2025-05-14T06:34:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.85516,45.40355,,,Terminée,2025-05-15T09:52:42
+,Information,Pression Faible/Forte,,,,,,,,,2025-05-14T19:35:43,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-14T19:35:43
+9000475,Requete,Branche tombée,,,,,,Rosemont - La Petite-Patrie,,,2025-05-14T22:28:00,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.66636,45.60856,,,Terminée,2025-05-18T13:36:08
+,Information,*Legacy activity,,,,,,,,,2025-05-15T09:16:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-15T09:16:22
+9000338,Commentaire,Fuite d'eau,,,,,,Pierrefonds - Roxboro,,,2025-05-15T15:37:53,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.74705,45.49437,,,Terminée,2025-05-16T16:10:21
+9000319,Requete,*Z-Puisard,,,,,,Senneville,,,2025-05-16T00:17:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.59811,45.69033,,,Terminée,2025-05-19T13:46:58
+9000486,Plainte,Fermeture d'entrée d'eau,,,,,,Montréal-Ouest,,,2025-05-16T04:23:12,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.77911,45.45438,,,Terminée,2025-05-18T20:42:49
+9000253,Requete,"*Bac de recyclage Endommagé, perdu, volé",,,,,,Saint-Laurent,,,2025-05-16T04:23:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.92638,45.59138,,,Terminée,2025-05-23T06:00:44
+9000445,Plainte,Bac montréalais (67 litres),,,,,,Beaconsfield,,,2025-05-16T04:26:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.76245,45.48083,,,Terminée,2025-05-20T06:28:29
+9000374,Commentaire,"*Bac de recyclage Endommagé, perdu, volé",,,,,,Le Sud-Ouest,,,2025-05-16T16:03:56,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.67603,45.53601,,,Terminée,2025-05-24T10:12:29
+9000571,Requete,Retour DDS,,,,,,L'Île-Bizard - Sainte-Geneviève,,,2025-05-16T19:01:39,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.51594,45.44822,,,Terminée,2025-05-21T15:12:54
+9000359,Requete,Signalisation - Neige,,,,,,LaSalle,,,2025-05-16T19:37:58,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.84821,45.43981,,,Terminée,2025-05-17T12:55:02
+,Information,Parc - Propreté,,,,,,,,,2025-05-17T00:50:59,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-17T00:50:59
+9000530,Requete,Centre de services 311,,,,,,Lachine,,,2025-05-17T02:20:49,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.53299,45.48446,,,Terminée,2025-05-20T13:43:16
+9000103,Requete,Bac roulant - Matières organiques,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-05-17T12:09:34,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.70495,45.52754,,,Terminée,2025-05-20T10:47:25
+9000118,Requete,Mobilier de parc,,,,,,Côte-Saint-Luc,,,2025-05-17T22:36:00,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT B,-73.55661,45.66091,,,Prise en charge,2025-05-18T08:19:00
+,Information,Horticulture - Entretien,,,,,,,,,2025-05-18T18:48:24,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-18T18:48:24
+9000509,Commentaire,Centre de services 311,,,,,,Le Sud-Ouest,,,2025-05-18T22:41:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.69697,45.62823,,,Terminée,2025-05-20T02:42:27
+9000350,Requete,*Y-Égout - Divers,,,,,,Mont-Royal,,,2025-05-19T03:20:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.91602,45.51255,,,Terminée,2025-05-22T03:23:43
+9000574,Requete,Fuite d'eau,,,,,,Ville de Montréal,,,2025-05-19T04:19:24,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT C,-73.93488,45.4858,,,Terminée,2025-05-19T05:05:55
+,Information,"*Bac de déchets Endommagé, perdu, volé",,,,,,,,,2025-05-19T16:08:22,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-19T16:08:22
+,Information,*Legacy activity,,,,,,,,,2025-05-19T16:54:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-19T16:54:21
+9000122,Requete,Distribution de sacs,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-05-20T13:27:57,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.61396,45.69923,,,Terminée,2025-05-23T13:16:41
+,Information,Collecte d'arbres de Noël,,,,,,,,,2025-05-20T22:48:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-20T22:48:25
+9000294,Requete,Puisard/TH-Refoulement/Débordement/Blocage,,,,,,Extérieur de Montréal,,,2025-05-21T12:01:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5374,45.54649,,,Terminée,2025-05-22T01:22:34
+,Information,Travaux Élagage,,,,,,,,,2025-05-21T14:50:48,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-21T14:50:48
+9000076,Requete,Danger potentiel - Arbre,,,,,,Anjou,,,2025-05-21T14:55:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.75712,45.42518,,,Terminée,2025-05-28T17:53:09
+9000287,Requete,Animal mort,,,,,,Rosemont - La Petite-Patrie,,,2025-05-21T15:30:25,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.51707,45.68115,,,Terminée,2025-05-28T20:04:43
+9000286,Requete,Sports et loisirs - Activités,,,,,,LaSalle,,,2025-05-21T16:48:34,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.60724,45.45645,,,Terminée,2025-05-21T19:42:52
+9000535,Requete,SRRR,,,,,,Verdun,,,2025-05-21T23:06:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.86839,45.4583,,,Terminée,2025-05-22T17:04:30
+,Information,Gazon ou mauvaises herbes - Domaine public,,,,,,,,,2025-05-22T00:03:05,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-22T00:03:05
+,Information,Distribution au comptoir du bac montréalais (67 litres),,,,,,,,,2025-05-22T09:43:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-22T09:43:16
+9000056,Requete,Retour DDS,,,,,,Verdun,,,2025-05-22T11:15:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.75377,45.41332,,,Terminée,2025-05-25T01:08:35
+9000008,Requete,Graffitis - Domaine public,,,,,,Beaconsfield,,,2025-05-22T13:58:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.6008,45.65286,,,Terminée,2025-05-23T07:49:50
+9000260,Requete,Occupation du domaine public,,,,,,Rivière-des-Prairies - Pointe-aux-Trembles,,,2025-05-22T23:15:45,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.56473,45.45265,,,Terminée,2025-05-27T15:53:34
+9000020,Requete,Danger potentiel - Arbre,,,,,,Outremont,,,2025-05-23T02:56:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.55741,45.47952,,,Terminée,2025-05-31T22:13:42
+9000232,Requete,Manque d'eau,,,,,,Le Plateau-Mont-Royal,,,2025-05-23T13:37:07,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,-73.74009,45.49573,,,Terminée,2025-05-25T17:42:55
+9000052,Requete,Signalisation écrite -  Entretien,,,,,,Saint-Laurent,,,2025-05-23T17:36:59,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.5367,45.45987,,,Terminée,2025-05-29T14:27:23
+,Information,Pression Faible/Forte,,,,,,,,,2025-05-23T18:20:12,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,,,,,,2025-05-23T18:20:12
+,Information,Puisard/TH-Couvercle bruyant,,,,,,,,,2025-05-24T00:38:21,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-24T00:38:21
+9000256,Commentaire,Fuite d'eau,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-05-24T10:31:43,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.77135,45.69915,,,Terminée,2025-05-25T00:26:53
+9000382,Requete,Bac roulant,,,,,,Montréal-Nord,,,2025-05-24T20:17:05,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.51785,45.45369,,,Terminée,2025-05-26T04:51:58
+,Information,Airbnb,,,,,,,,,2025-05-25T09:45:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-25T09:45:11
+9000011,Requete,Pression Faible/Forte,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-05-25T15:54:01,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.90909,45.55286,,,Terminée,2025-05-26T09:43:36
+,Information,Panier de parc à vider,,,,,,,,,2025-05-25T16:45:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-25T16:45:14
+9000270,Requete,Entrée d'eau en plomb-Demande de filtre,,,,,,L'Île-Bizard - Sainte-Geneviève,,,2025-05-25T19:42:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.91894,45.68037,,,Terminée,2025-05-28T03:47:34
+9000511,Requete,Entrée d'eau en plomb-Demande de filtre,,,,,,Montréal-Nord,,,2025-05-26T05:19:15,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,-73.92453,45.41592,,,Terminée,2025-05-26T07:09:49
+9000472,Commentaire,Borne d'incendie - Entretien,,,,,,Mercier - Hochelaga-Maisonneuve,,,2025-05-26T15:47:31,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.94014,45.46336,,,Terminée,2025-05-30T13:18:46
+,Information,Entrée d'eau en plomb-Demande de filtre,,,,,,,,,2025-05-26T19:44:53,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT A,,,,,,2025-05-26T19:44:53
+9000032,Requete,Encaissement - Urbanisme et Permis,,,,,,L'Île-Bizard - Sainte-Geneviève,,,2025-05-27T07:52:11,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.94903,45.44939,,,Terminée,2025-05-28T20:46:26
+9000300,Requete,Sports et loisirs - Activités,,,,,,Outremont,,,2025-05-28T11:55:35,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.5696,45.42481,,,Terminée,2025-05-31T12:50:16
+9000109,Requete,Mesure d'apaisement - Circulation,,,,,,Kirkland,,,2025-05-28T16:11:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.57878,45.65947,,,Terminée,2025-06-08T05:06:08
+,Information,Entrée d'eau en plomb-Autre demande,,,,,,,,,2025-05-29T15:26:29,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-29T15:26:29
+,Information,"*Bac de recyclage Endommagé, perdu, volé",,,,,,,,,2025-05-29T18:04:04,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-29T18:04:04
+9000453,Requete,Plantation d'arbre,,,,,,Saint-Laurent,,,2025-05-30T01:08:53,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.58771,45.47572,,,Terminée,2025-06-03T21:20:22
+9000064,Requete,Taxes foncières,,,,,,Saint-Léonard,,,2025-05-30T05:25:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.64057,45.44427,,,Terminée,2025-06-01T06:31:16
+,Information,Signalisation cachée par des végétaux,,,,,,,,,2025-05-30T07:49:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-05-30T07:49:33
+,Information,Distribution de sacs,,,,,,,,,2025-05-30T16:32:11,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-30T16:32:11
+,Information,Mobilier de parc,,,,,,,,,2025-05-30T23:22:32,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-05-30T23:22:32
+,Information,Élagage,,,,,,,,,2025-05-31T00:01:18,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-05-31T00:01:18
+9000247,Requete,Nid-de-poule,,,,,,Beaconsfield,,,2025-05-31T11:37:57,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.73473,45.69944,,,Terminée,2025-06-01T04:21:45
+9000583,Requete,Encombrants non ramassés,,,,,,Saint-Laurent,,,2025-05-31T14:33:08,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.84653,45.60307,,,Terminée,2025-05-31T19:35:17
+9000279,Requete,Gazon ou herbes hautes - Domaine privé,,,,,,Beaconsfield,,,2025-05-31T16:43:07,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.60236,45.57324,,,Terminée,2025-06-04T15:23:47
+,Information,Prise de rendez-vous,,,,,,,,,2025-06-01T06:06:59,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-06-01T06:06:59
+9000467,Requete,Fermeture d'une conduite d'eau - Urgence,,,,,,Ville-Marie,,,2025-06-01T06:07:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.60191,45.46281,,,Terminée,2025-06-01T06:28:08
+,Information,Feux de circulation - Entretien,,,,,,,,,2025-06-01T08:51:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-06-01T08:51:19
+,Information,Encombrants non ramassés,,,,,,,,,2025-06-01T13:28:12,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-06-01T13:28:12
+9000084,Requete,Grand parc,,,,,,Mont-Royal,,,2025-06-01T23:20:42,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.90251,45.6467,,,Terminée,2025-06-03T05:23:47
+9000027,Requete,Éclairage existant - Entretien,,,,,,Mont-Royal,,,2025-06-02T08:35:29,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.62192,45.54011,,,Terminée,2025-06-03T16:05:07
+9000424,Requete,Installations sportives intérieures - Entretien,,,,,,Mont-Royal,,,2025-06-02T19:46:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.77958,45.54792,,,Terminée,2025-06-13T06:07:37
+9000364,Requete,Chaussée glissante,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-06-03T14:41:04,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.63929,45.63369,,,Terminée,2025-06-06T08:39:31
+9000197,Requete,IRP - Police,,,,,,Sainte-Anne-de-Bellevue,,,2025-06-03T16:06:03,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.94764,45.53458,,,Terminée,2025-06-07T22:30:23
+,Information,Bruit,,,,,,,,,2025-06-04T00:05:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-06-04T00:05:44
+9000351,Requete,SRRR,,,,,,Dorval,,,2025-06-04T07:05:52,Mobile,0,0,0,0,0,0,1,0,0,SYNTHETIC UNIT C,-73.73038,45.53641,,,Terminée,2025-06-12T13:23:44
+9000250,Requete,Installations sportives extérieures - Entretien,,,,,,Montréal-Nord,,,2025-06-04T10:51:27,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.82057,45.48714,,,Terminée,2025-06-13T17:30:47
+9000125,Requete,Éviction,,,,,,Pierrefonds - Roxboro,,,2025-06-04T14:17:50,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.91446,45.451,,,Terminée,2025-06-06T04:32:15
+9000327,Requete,Recyclage - Non ramassé,,,,,,Saint-Laurent,,,2025-06-04T14:42:20,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.77399,45.53373,,,Terminée,2025-06-06T19:22:16
+,Information,Puisard/TH-Couvercle Abs./Déplacé,,,,,,,,,2025-06-04T21:29:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-06-04T21:29:02
+9000536,Requete,Itinérance et cohabitation sociale,,,,,,LaSalle,,,2025-06-05T06:41:09,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.86116,45.47521,,,Terminée,2025-06-06T07:24:40
+9000075,Requete,Collecte des matières organiques,,,,,,Côte-Saint-Luc,,,2025-06-05T07:39:21,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.59084,45.60066,,,Terminée,2025-06-05T09:46:35
+,Information,Collecte de résidus verts,,,,,,,,,2025-06-05T07:44:37,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-06-05T07:44:37
+,Information,Signalisation cachée par des végétaux,,,,,,,,,2025-06-05T12:04:36,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-06-05T12:04:36
+9000208,Requete,Éviction,,,,,,Villeray-Saint-Michel - Parc-Extension,,,2025-06-05T13:37:14,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.91397,45.49636,,,Acceptée,2025-06-06T03:56:56
+,Information,Débris sur la voie publique,,,,,,,,,2025-06-05T14:08:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-06-05T14:08:19
+9000068,Requete,Stationnement - Études,,,,,,Westmount,,,2025-06-05T14:52:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.54192,45.52802,,,Terminée,2025-06-09T10:20:20
+9000291,Requete,Stationnement - Études,,,,,,Saint-Laurent,,,2025-06-05T21:23:47,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,-73.9427,45.62238,,,Terminée,2025-06-07T11:52:01
+,Information,Taxes foncières,,,,,,,,,2025-06-07T00:27:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-06-07T00:27:37
+9000098,Requete,Distribution au comptoir du bac montréalais (67 litres),,,,,,Saint-Laurent,,,2025-06-07T12:11:45,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.77883,45.63271,,,Terminée,2025-06-09T02:56:34
+9000402,Plainte,Permis - Divers,,,,,,Côte-Saint-Luc,,,2025-06-07T19:40:33,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.52597,45.43676,,,Terminée,2025-06-08T05:36:09
+9000506,Requete,Signalisation non autorisée - Ramassage,,,,,,Saint-Léonard,,,2025-06-08T07:18:47,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.51638,45.48208,,,Terminée,2025-06-09T22:22:04
+,Information,Taxes foncières,,,,,,,,,2025-06-08T08:34:29,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-06-08T08:34:29
+9000243,Requete,Panneau de signalisation entretien prioritaire,,,,,,Anjou,,,2025-06-08T09:39:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.83051,45.57907,,,Terminée,2025-06-13T04:23:08
+,Information,Collecte des matières organiques,,,,,,,,,2025-06-08T12:09:52,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-06-08T12:09:52
+9000280,Requete,Parc - Propreté,,,,,,Ville-Marie,,,2025-06-08T21:56:19,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.52317,45.41829,,,Terminée,2025-06-10T12:21:50
+9000063,Requete,Piste cyclable déneigement,,,,,,Côte-des-Neiges - Notre-Dame-de-Grâce,,,2025-06-08T22:07:47,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.73619,45.47345,,,Terminée,2025-06-09T09:36:26
+9000450,Requete,Branche tombée,,,,,,Montréal-Ouest,,,2025-06-09T21:49:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.55828,45.45328,,,Terminée,2025-06-11T07:21:58
+,Information,Signalisation écrite -  Entretien,,,,,,,,,2025-06-10T02:42:02,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,,,,,,2025-06-10T02:42:02
+9000136,Plainte,Trottoir ou bordure - Réparation,,,,,,Pointe-Claire,,,2025-06-10T03:19:59,Courriel,0,1,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.88666,45.68887,,,Terminée,2025-06-15T00:45:09
+9000497,Requete,Extermination à l'extérieur - Insectes,,,,,,Sainte-Anne-de-Bellevue,,,2025-06-10T06:13:40,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.78652,45.615,,,Terminée,2025-06-13T03:50:52
+,Information,Marquage de la chaussée - Existant,,,,,,,,,2025-06-10T09:00:49,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-06-10T09:00:49
+9000385,Requete,Centre de services 311,,,,,,Ville de Montréal,,,2025-06-10T09:25:30,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.52066,45.69442,,,Refusée,2025-06-10T23:39:21
+9000113,Commentaire,Gazon ou herbes hautes - Domaine privé,,,,,,Sainte-Anne-de-Bellevue,,,2025-06-11T14:04:05,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.84032,45.69407,,,Terminée,2025-06-13T04:43:50
+9000555,Requete,Danger potentiel - Arbre,,,,,,Westmount,,,2025-06-11T19:45:44,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.69248,45.41176,,,Terminée,2025-06-12T06:10:52
+9000398,Requete,Distribution au comptoir du bac montréalais (67 litres),,,,,,Baie-d'Urfé,,,2025-06-12T07:41:30,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.5042,45.47805,,,Terminée,2025-06-12T11:18:19
+9000369,Requete,Fuite d'eau,,,,,,Anjou,,,2025-06-12T21:53:56,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT B,-73.94379,45.57621,,,Prise en charge,2025-06-17T07:49:49
+,Information,Débris sur la voie publique,,,,,,,,,2025-06-12T22:10:38,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT A,,,,,,2025-06-12T22:10:38
+,Information,Collecte de résidus verts,,,,,,,,,2025-06-14T02:42:30,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-06-14T02:42:30
+9000336,Requete,IRP - Fermeture de rue,,,,,,Beaconsfield,,,2025-06-14T04:23:54,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.81258,45.43536,,,Terminée,2025-06-17T12:41:02
+9000194,Requete,Chaussée glissante,,,,,,Montréal-Nord,,,2025-06-14T06:08:37,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT A,-73.90873,45.64931,,,Terminée,2025-06-21T07:51:19
+9000411,Requete,Fuite d'eau,,,,,,Dollard-des-Ormeaux,,,2025-06-14T08:59:58,Internet,0,0,0,0,0,0,0,0,1,SYNTHETIC UNIT A,-73.93731,45.67419,,,Terminée,2025-06-15T12:33:22
+,Information,Logement - Inspection,,,,,,,,,2025-06-14T15:27:48,Personne,0,0,1,0,0,0,0,0,0,SYNTHETIC UNIT C,,,,,,2025-06-14T15:27:48
+9000390,Requete,Logement - Inspection,,,,,,L'Île-Bizard - Sainte-Geneviève,,,2025-06-14T20:39:16,Téléphone,1,0,0,0,0,0,0,0,0,SYNTHETIC UNIT C,-73.88593,45.69177,,,Acceptée,2025-06-16T11:51:06
