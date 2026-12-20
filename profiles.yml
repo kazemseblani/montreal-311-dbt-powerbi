@@ -1,0 +1,7 @@
+montreal_311:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/montreal_311.duckdb
+      threads: 4
