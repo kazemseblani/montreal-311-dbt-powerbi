@@ -24,7 +24,9 @@ jobs:
         run: mkdir -p data
 
       - name: Build and test the dbt project on the sample data
-        run: dbt build --target ci --vars "{raw_311_path: tests/fixtures/requetes311_sample.csv}"
+        run: |
+          dbt build --target ci --vars "{raw_311_path: tests/fixtures/requetes311_sample.csv}"
 
       - name: Export marts to Parquet
-        run: python scripts/export_parquet.py --db data/ci.duckdb --out data/ci_exports
+        run: |
+          python scripts/export_parquet.py --db data/ci.duckdb --out data/ci_exports
