@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "592f1c4f890990ca5074",
+  "position": {
+    "x": 287.454606215885,
+    "y": 177.94808956221453,
+    "z": 1000,
+    "height": 123.1948312353793,
+    "width": 292.92993204856856,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Median Resolution Days"
+                }
+              },
+              "queryRef": "_Measures.Median Resolution Days",
+              "nativeQueryRef": "Median Resolution Days"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

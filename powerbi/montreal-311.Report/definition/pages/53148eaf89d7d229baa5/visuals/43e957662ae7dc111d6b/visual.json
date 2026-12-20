@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "43e957662ae7dc111d6b",
+  "position": {
+    "x": 1375.2194497048015,
+    "y": 343.12044669711509,
+    "z": 5000,
+    "height": 183.42341539489806,
+    "width": 522.89361702127655,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fct_service_requests"
+                    }
+                  },
+                  "Property": "request_nature"
+                }
+              },
+              "queryRef": "fct_service_requests.request_nature",
+              "nativeQueryRef": "Request type",
+              "active": true,
+              "displayName": "Request type"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

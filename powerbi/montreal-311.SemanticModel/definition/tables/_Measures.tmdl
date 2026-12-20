@@ -1,0 +1,97 @@
+table _Measures
+	lineageTag: bcf97ae1-cb8e-485b-806f-539aa0321ea9
+
+	measure Requests = COUNTROWS ( fct_service_requests )
+		formatString: #,0
+		lineageTag: 833f6c7c-755f-4df5-b9c1-1e76b3e3fdc8
+
+	measure 'Completed Requests' =
+			
+			CALCULATE ( [Requests], fct_service_requests[is_completed] = TRUE () )
+		formatString: 0
+		lineageTag: f0652359-bc2b-49db-937f-18e9dad005eb
+
+	measure 'Completion Rate' = DIVIDE ( [Completed Requests], [Requests] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: e82526ac-ed6c-41e0-80e6-5a9d1cf79297
+
+	measure 'Open Requests' =
+			
+			CALCULATE ( [Requests], dim_status[status_group] = "Open" )
+		formatString: 0
+		lineageTag: 5c9f4d99-56a8-4319-9fa6-c0cfbef5e673
+
+	measure 'Median Resolution Days' =
+			
+			DIVIDE (
+			    CALCULATE (
+			        MEDIAN ( fct_service_requests[resolution_hours] ),
+			        fct_service_requests[is_completed] = TRUE ()
+			    ),
+			    24
+			)
+		lineageTag: f6dd4923-6064-4690-866b-36b7f11e4891
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'P90 Resolution Days' =
+			
+			DIVIDE (
+			    CALCULATE (
+			        PERCENTILE.INC ( fct_service_requests[resolution_hours], 0.9 ),
+			        fct_service_requests[is_completed] = TRUE ()
+			    ),
+			    24
+			)
+		lineageTag: f5ef3082-4a06-448e-8377-d125c9014842
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Information Requests' = SUM ( fct_information_requests_daily[information_requests] )
+		formatString: 0
+		lineageTag: 03c947dd-6439-46bd-b997-25a16adb4006
+
+	measure 'Requests Prior Year' = ```
+			
+			CALCULATE ( [Requests], SAMEPERIODLASTYEAR ( dim_date[full_date] ) )
+			
+			```
+		formatString: 0
+		lineageTag: 6a580b56-4df5-4e6e-b4f9-286607c80ed5
+
+	measure 'Requests YoY %' = ```
+			
+			DIVIDE ( [Requests] - [Requests Prior Year], [Requests Prior Year] )
+			
+			```
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 5d479c19-d9fe-46c4-853b-d015608a092a
+
+	measure 'Requests 7-Day Avg' =
+			
+			AVERAGEX (
+			    DATESINPERIOD ( dim_date[full_date], MAX ( dim_date[full_date] ), -7, DAY ),
+			    [Requests]
+			)
+		lineageTag: 5e610bf9-d8b9-49ae-ad1b-204f7add1fa9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Column1
+		dataType: string
+		lineageTag: 05099a97-9c6f-47ff-8513-ea4451e03261
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				  Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t])
+				in
+				  Source
+
+	annotation PBI_ResultType = Table
+

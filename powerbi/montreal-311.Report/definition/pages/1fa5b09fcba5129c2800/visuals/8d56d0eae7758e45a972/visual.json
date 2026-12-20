@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "8d56d0eae7758e45a972",
+  "position": {
+    "x": 892.47811072741445,
+    "y": 936.28071738888264,
+    "z": 2001,
+    "height": 33.915863560043242,
+    "width": 672.66462727419093,
+    "tabOrder": 2001
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Differences may reflect request mix and local recording practices, not performance alone"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

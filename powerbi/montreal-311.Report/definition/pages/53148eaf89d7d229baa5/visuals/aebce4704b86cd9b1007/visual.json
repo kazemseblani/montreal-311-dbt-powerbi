@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "aebce4704b86cd9b1007",
+  "position": {
+    "x": 0,
+    "y": 982.82098696669266,
+    "z": 7004,
+    "height": 65.7039099922023,
+    "width": 1919.1017043555753,
+    "tabOrder": 7004
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Key takeaway:  Requests follow a clear seasonal pattern, peaking in spring and summer. 2026 ran above earlier years from April to August. Of the requests, 94.7% are completed, with a median of 4.7 days."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

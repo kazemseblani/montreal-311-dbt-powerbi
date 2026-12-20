@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "montreal-311"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9bc3453e-7b57-4497-9b6a-fcf601cb8200"
+  }
+}

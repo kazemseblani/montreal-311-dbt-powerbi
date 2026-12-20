@@ -1,0 +1,41 @@
+table dim_borough
+	lineageTag: 2b974d81-a952-442c-993d-8cd910fe9c30
+
+	column borough_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 208570b5-f9cb-455c-b607-a2f282f25611
+		summarizeBy: none
+		sourceColumn: borough_key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column borough_name
+		dataType: string
+		lineageTag: 72a807f4-2737-4352-82ed-31b630613a07
+		summarizeBy: none
+		sourceColumn: borough_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column borough_type
+		dataType: string
+		lineageTag: 3985dcc2-3c56-4bda-afcb-3f609ef17a23
+		summarizeBy: none
+		sourceColumn: borough_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_borough = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(ExportFolder & "\dim_borough.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

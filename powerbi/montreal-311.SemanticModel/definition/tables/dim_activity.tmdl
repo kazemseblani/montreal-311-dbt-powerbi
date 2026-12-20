@@ -1,0 +1,49 @@
+table dim_activity
+	lineageTag: 380d4c5d-fe60-4404-82d1-fea6508df92c
+
+	column activity_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 61412749-f828-4792-bf72-18e0ab1c6300
+		summarizeBy: none
+		sourceColumn: activity_key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column activity_name_fr
+		dataType: string
+		lineageTag: 8545f792-4a16-4e7c-8ad4-f2c6d352d83a
+		summarizeBy: none
+		sourceColumn: activity_name_fr
+
+		annotation SummarizationSetBy = Automatic
+
+	column activity_label
+		dataType: string
+		lineageTag: 002e7957-5dc4-4229-8ef9-c09dde04320b
+		summarizeBy: none
+		sourceColumn: activity_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: cbd66774-03b2-481b-a023-0fbbd8456b45
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_activity = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(ExportFolder & "\dim_activity.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

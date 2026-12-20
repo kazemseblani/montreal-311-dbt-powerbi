@@ -9,16 +9,18 @@ DB_PATH = "data/montreal_311.duckdb"
 TOP_ACTIVITIES = 60
 
 QUERIES = {
-    "All boroughs": """
-        SELECT borough_name, count(*) AS rows
-        FROM main.stg_311_requests
-        WHERE borough_name IS NOT NULL
-        GROUP BY 1 ORDER BY 1""",
-    f"Top {TOP_ACTIVITIES} activities (service requests)": f"""
-        SELECT activity_name, count(*) AS rows
-        FROM main.stg_311_requests
-        WHERE request_nature <> 'Information'
-        GROUP BY 1 ORDER BY 2 DESC LIMIT {TOP_ACTIVITIES}""",
+    "Share of service requests by category": """
+        SELECT a.category, count(*) AS rows,
+               round(100.0 * count(*) / sum(count(*)) OVER (), 1) AS pct
+        FROM main.fct_service_requests f
+        JOIN main.dim_activity a USING (activity_key)
+        GROUP BY 1 ORDER BY 2 DESC""",
+    "Top 80 unmapped activities (category Other)": """
+        SELECT a.activity_label, count(*) AS rows
+        FROM main.fct_service_requests f
+        JOIN main.dim_activity a USING (activity_key)
+        WHERE a.category = 'Other'
+        GROUP BY 1 ORDER BY 2 DESC LIMIT 80""",
 }
 
 

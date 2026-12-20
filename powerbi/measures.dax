@@ -1,0 +1,41 @@
+Requests = COUNTROWS ( fct_service_requests )
+
+Completed Requests =
+CALCULATE ( [Requests], fct_service_requests[is_completed] = TRUE () )
+
+Completion Rate = DIVIDE ( [Completed Requests], [Requests] )
+
+Open Requests =
+CALCULATE ( [Requests], dim_status[status_group] = "Open" )
+
+Median Resolution Days =
+DIVIDE (
+    CALCULATE (
+        MEDIAN ( fct_service_requests[resolution_hours] ),
+        fct_service_requests[is_completed] = TRUE ()
+    ),
+    24
+)
+
+P90 Resolution Days =
+DIVIDE (
+    CALCULATE (
+        PERCENTILE.INC ( fct_service_requests[resolution_hours], 0.9 ),
+        fct_service_requests[is_completed] = TRUE ()
+    ),
+    24
+)
+
+Information Requests = SUM ( fct_information_requests_daily[information_requests] )
+
+Requests Prior Year =
+CALCULATE ( [Requests], SAMEPERIODLASTYEAR ( dim_date[full_date] ) )
+
+Requests YoY % =
+DIVIDE ( [Requests] - [Requests Prior Year], [Requests Prior Year] )
+
+Requests 7-Day Avg =
+AVERAGEX (
+    DATESINPERIOD ( dim_date[full_date], MAX ( dim_date[full_date] ), -7, DAY ),
+    [Requests]
+)

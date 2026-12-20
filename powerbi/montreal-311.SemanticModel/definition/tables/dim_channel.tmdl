@@ -1,0 +1,41 @@
+table dim_channel
+	lineageTag: 49347654-e643-4522-a5d7-366ef46b01ed
+
+	column channel_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 92de0447-f55f-4cf7-a2a3-3b986330fcd1
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_name_fr
+		dataType: string
+		lineageTag: 9ee66dae-5afb-4f57-b6c6-b939ecb87cd6
+		summarizeBy: none
+		sourceColumn: channel_name_fr
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_name
+		dataType: string
+		lineageTag: 54c764ed-5a5e-4368-8fe4-b81b292306df
+		summarizeBy: none
+		sourceColumn: channel_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_channel = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(ExportFolder & "\dim_channel.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

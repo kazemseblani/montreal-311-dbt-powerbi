@@ -1,0 +1,49 @@
+table fct_information_requests_daily
+	lineageTag: ff6b95b6-dc90-458a-9673-79f7b29df19b
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 203ad0f3-b5c4-4e2f-8af6-b4cdae283732
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column activity_key
+		dataType: int64
+		formatString: 0
+		lineageTag: fe0cf8a8-145f-49b6-94ac-cf904a9452f0
+		summarizeBy: none
+		sourceColumn: activity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 7186979a-125f-4cb8-a60f-b6bba40077ef
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column information_requests
+		dataType: int64
+		formatString: 0
+		lineageTag: 87a1db32-575d-4adc-b524-fb550c41471c
+		summarizeBy: sum
+		sourceColumn: information_requests
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fct_information_requests_daily = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(ExportFolder & "\fct_information_requests_daily.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

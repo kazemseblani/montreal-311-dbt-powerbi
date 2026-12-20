@@ -1,0 +1,49 @@
+table dim_status
+	lineageTag: 0b0716b8-5632-4512-a1a7-c56e2c6b5dc6
+
+	column status_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dc871f90-96e0-45e9-a3e2-9351bfba55c0
+		summarizeBy: none
+		sourceColumn: status_key
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column status_name_fr
+		dataType: string
+		lineageTag: 9a75fad7-4006-4961-9957-2009edc1ec2a
+		summarizeBy: none
+		sourceColumn: status_name_fr
+
+		annotation SummarizationSetBy = Automatic
+
+	column status_name_en
+		dataType: string
+		lineageTag: a828cc8b-a357-45a1-ae0d-fb041ea62681
+		summarizeBy: none
+		sourceColumn: status_name_en
+
+		annotation SummarizationSetBy = Automatic
+
+	column status_group
+		dataType: string
+		lineageTag: 1e0fbfb6-fef2-44b8-84d8-df5726a6db34
+		summarizeBy: none
+		sourceColumn: status_group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_status = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(ExportFolder & "\dim_status.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

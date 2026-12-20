@@ -1,0 +1,36 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "69312fa0ab5e461765b1",
+  "position": {
+    "x": 10.950651665367049,
+    "y": 1048.5248969588949,
+    "z": 7000,
+    "height": 30.114292079759384,
+    "width": 1908.1510526902082,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Data: Ville de Montréal, 311 service requests (CC-BY 4.0). Data through 19 Dec 2026, so the latest period is incomplete. Resolution time is approximated from the last status date of completed requests",
+                    "textStyle": {
+                      "fontStyle": "italic"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,152 @@
+table fct_service_requests
+	lineageTag: e02ddd76-2bd2-42f5-88a1-1074466f4e43
+
+	column request_id
+		dataType: string
+		isHidden
+		lineageTag: 4e3d86c1-d99b-46a6-8f47-8a28ee721951
+		summarizeBy: none
+		sourceColumn: request_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		lineageTag: d4e97c80-da79-4506-8d2f-8dce8a4fbbcf
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column borough_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f5f154d-7fea-4c6b-b753-bab8b11d7979
+		summarizeBy: none
+		sourceColumn: borough_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column activity_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 026949c0-5f16-4371-b711-fe5e57172341
+		summarizeBy: none
+		sourceColumn: activity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_key
+		dataType: int64
+		formatString: 0
+		lineageTag: a3e1381b-979a-499c-b0be-2b7b972f89ba
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column status_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 1023474b-9e94-45e0-9c4a-96dc987119d4
+		summarizeBy: none
+		sourceColumn: status_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column request_nature
+		dataType: string
+		lineageTag: 3738fa99-783a-4c5c-8979-1ea4ac2b928a
+		summarizeBy: none
+		sourceColumn: request_nature
+
+		annotation SummarizationSetBy = Automatic
+
+	column responsible_unit
+		dataType: string
+		lineageTag: a2f0dcf7-01d0-4073-8841-ea7452b9ae7b
+		summarizeBy: none
+		sourceColumn: responsible_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_at
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: f49c1a88-93dc-4890-bdcd-d75ea7740266
+		summarizeBy: none
+		sourceColumn: created_at
+
+		variation Variation
+			isDefault
+			relationship: e4ce2c12-4db9-44ec-9b84-6b5160dbaf00
+			defaultHierarchy: LocalDateTable_94aa5e7e-c6f3-4b40-add1-c5ebaed7c6f9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_status_at
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 61270242-a034-4ef0-86d2-a5f4484d1c4f
+		summarizeBy: none
+		sourceColumn: last_status_at
+
+		variation Variation
+			isDefault
+			relationship: 70585752-a1e0-47eb-bfa9-2b91ecaabc9c
+			defaultHierarchy: LocalDateTable_29e78338-ea51-4c0b-aa6c-2256265f4f1d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column latitude
+		dataType: double
+		lineageTag: 253373b5-f14c-4d27-a8a3-def4e33e6b79
+		summarizeBy: sum
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column longitude
+		dataType: double
+		lineageTag: 66d2eccd-00f6-4eb2-8b31-1b8e5b184d5c
+		summarizeBy: sum
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column is_completed
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 508b0e21-560f-474b-8a0c-fb69c62ff40a
+		summarizeBy: none
+		sourceColumn: is_completed
+
+		annotation SummarizationSetBy = Automatic
+
+	column resolution_hours
+		dataType: double
+		lineageTag: 0512acc5-1f21-469c-8b61-f3fb45a97002
+		summarizeBy: sum
+		sourceColumn: resolution_hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fct_service_requests = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(ExportFolder & "\fct_service_requests.parquet"))
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

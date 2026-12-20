@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "54e67710aad1abe300be",
+  "position": {
+    "x": 0,
+    "y": 969.13267238498383,
+    "z": 2005,
+    "height": 60.228584159518768,
+    "width": 1697.3510081318925,
+    "tabOrder": 2005
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Key takeaway: The busiest boroughs handle 150K to 180K requests each. Median resolution time ranges from about 2 days (Ville-Marie) to about 14 days (L'Île-Bizard-Sainte-Geneviève), though request mix and recording practices affect this."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

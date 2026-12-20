@@ -1,0 +1,42 @@
+relationship e4ce2c12-4db9-44ec-9b84-6b5160dbaf00
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fct_service_requests.created_at
+	toColumn: LocalDateTable_94aa5e7e-c6f3-4b40-add1-c5ebaed7c6f9.Date
+
+relationship 70585752-a1e0-47eb-bfa9-2b91ecaabc9c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fct_service_requests.last_status_at
+	toColumn: LocalDateTable_29e78338-ea51-4c0b-aa6c-2256265f4f1d.Date
+
+relationship AutoDetected_831a5102-e2fa-4f36-865d-661b7eccb8ef
+	fromColumn: fct_service_requests.date_key
+	toColumn: dim_date.date_key
+
+relationship AutoDetected_596331c7-a4f0-4e30-8dca-d5d0a1b2beac
+	fromColumn: fct_information_requests_daily.date_key
+	toColumn: dim_date.date_key
+
+relationship AutoDetected_54f14ca6-22f4-4c1c-959c-2cc812c0f8cd
+	fromColumn: fct_service_requests.borough_key
+	toColumn: dim_borough.borough_key
+
+relationship AutoDetected_80b84d45-6b30-4b80-b6ab-cbeaae950faa
+	fromColumn: fct_service_requests.activity_key
+	toColumn: dim_activity.activity_key
+
+relationship AutoDetected_6119716f-ec62-4749-a996-4def6a058061
+	fromColumn: fct_information_requests_daily.activity_key
+	toColumn: dim_activity.activity_key
+
+relationship AutoDetected_0671ebee-aee7-4c5f-9001-4e0014d938b1
+	fromColumn: fct_service_requests.channel_key
+	toColumn: dim_channel.channel_key
+
+relationship AutoDetected_e5412c36-8c3b-4494-bce3-6cf40edb65f5
+	fromColumn: fct_information_requests_daily.channel_key
+	toColumn: dim_channel.channel_key
+
+relationship AutoDetected_4773fd72-3c32-4e70-8d16-fc3169172c93
+	fromColumn: fct_service_requests.status_key
+	toColumn: dim_status.status_key
+

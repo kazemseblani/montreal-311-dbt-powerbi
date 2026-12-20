@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "791a149ac5101b54de90",
+  "position": {
+    "x": 0,
+    "y": 969.13267238498383,
+    "z": 4003,
+    "height": 65.7039099922023,
+    "width": 1919.1017043555753,
+    "tabOrder": 4003
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Key takeaway:  "
+                  },
+                  {
+                    "value": "Key takeaway:",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": " Waste and recycling and cleanliness make up over a third of requests. Speed varies more by activity than by category, from hours for traffic lights to about three weeks for bin requests, and the slowest 10% of many activities take two months or more"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

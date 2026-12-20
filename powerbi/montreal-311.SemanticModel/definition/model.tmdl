@@ -1,0 +1,29 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["ExportFolder","dim_date","dim_borough","dim_activity","dim_channel","dim_status","fct_service_requests","fct_information_requests_daily","_Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_date
+ref table DateTableTemplate_16ddc316-bb96-4962-b50f-c85d199ddeb5
+ref table dim_borough
+ref table dim_activity
+ref table dim_channel
+ref table dim_status
+ref table fct_service_requests
+ref table LocalDateTable_94aa5e7e-c6f3-4b40-add1-c5ebaed7c6f9
+ref table LocalDateTable_29e78338-ea51-4c0b-aa6c-2256265f4f1d
+ref table fct_information_requests_daily
+ref table _Measures
+
+ref cultureInfo en-US
+

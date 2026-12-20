@@ -1,0 +1,9 @@
+expression ExportFolder =
+		let
+		    Source = "C:\Users\kazem\OneDrive\Desktop\Data Science\Github\montreal-311-dbt-powerbi\data\exports" meta [IsParameterQuery = true, IsParameterQueryRequired = false, Type = type text]
+		in
+		    Source
+	lineageTag: 2194949c-019b-4526-b8a6-90e243768b01
+
+	annotation PBI_ResultType = Text
+
