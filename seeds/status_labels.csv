@@ -1,0 +1,10 @@
+status_name_fr,status_name_en,status_group
+"Terminée","Completed","Completed"
+"Refusée","Refused","Closed without action"
+"Annulée","Cancelled","Closed without action"
+"Supprimée","Deleted","Closed without action"
+"Prise en charge","In progress","Open"
+"Transmise pour traitement","Forwarded for processing","Open"
+"Acceptée","Accepted","Open"
+"Réactivée","Reactivated","Open"
+"Urgente","Urgent","Open"

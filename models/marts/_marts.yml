@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: dim_date
+    columns:
+      - name: date_key
+        data_tests: [unique, not_null]
+  - name: dim_borough
+    columns:
+      - name: borough_key
+        data_tests: [unique, not_null]
+      - name: borough_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["Borough", "Reconstituted city", "City-wide", "Outside Montréal"]
+  - name: dim_activity
+    columns:
+      - name: activity_key
+        data_tests: [unique, not_null]
+  - name: dim_channel
+    columns:
+      - name: channel_key
+        data_tests: [unique, not_null]
+  - name: dim_status
+    columns:
+      - name: status_key
+        data_tests: [unique, not_null]

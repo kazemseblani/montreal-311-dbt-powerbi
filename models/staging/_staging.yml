@@ -6,25 +6,27 @@ models:
     columns:
       - name: request_id
         description: Unique ID. Empty for information requests.
-        tests:
+        data_tests:
           - unique
       - name: request_nature_fr
-        tests:
+        data_tests:
           - accepted_values:
-              values: ["Requete", "Information", "Commentaire", "Plainte"]
+              arguments:
+                values: ["Requete", "Information", "Commentaire", "Plainte"]
       - name: created_at
-        tests:
+        data_tests:
           - not_null
       - name: last_status
-        tests:
+        data_tests:
           - accepted_values:
-              values:
-                - "Terminée"
-                - "Refusée"
-                - "Prise en charge"
-                - "Annulée"
-                - "Transmise pour traitement"
-                - "Acceptée"
-                - "Supprimée"
-                - "Réactivée"
-                - "Urgente"
+              arguments:
+                values:
+                  - "Terminée"
+                  - "Refusée"
+                  - "Prise en charge"
+                  - "Annulée"
+                  - "Transmise pour traitement"
+                  - "Acceptée"
+                  - "Supprimée"
+                  - "Réactivée"
+                  - "Urgente"
