@@ -5,6 +5,7 @@ models:
     columns:
       - name: date_key
         data_tests: [unique, not_null]
+
   - name: dim_borough
     columns:
       - name: borough_key
@@ -14,15 +15,85 @@ models:
           - accepted_values:
               arguments:
                 values: ["Borough", "Reconstituted city", "City-wide", "Outside Montréal"]
+
   - name: dim_activity
     columns:
       - name: activity_key
         data_tests: [unique, not_null]
+
   - name: dim_channel
     columns:
       - name: channel_key
         data_tests: [unique, not_null]
+
   - name: dim_status
     columns:
       - name: status_key
         data_tests: [unique, not_null]
+
+  - name: fct_service_requests
+    description: One row per service request, complaint or comment.
+    columns:
+      - name: request_id
+        data_tests: [unique, not_null]
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: status_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_status')
+                field: status_key
+      - name: borough_key
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
+          - relationships:
+              arguments:
+                to: ref('dim_borough')
+                field: borough_key
+      - name: activity_key
+        data_tests:
+          - not_null:
+              config:
+                severity: warn
+          - relationships:
+              arguments:
+                to: ref('dim_activity')
+                field: activity_key
+      - name: channel_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_channel')
+                field: channel_key
+
+  - name: fct_information_requests_daily
+    description: Information requests counted by day, activity and channel.
+    columns:
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: activity_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_activity')
+                field: activity_key
+      - name: channel_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_channel')
+                field: channel_key
