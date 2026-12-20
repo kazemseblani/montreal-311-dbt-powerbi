@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_311_requests
+    description: Cleaned and typed 311 contacts (service requests, complaints, comments and information requests).
+    columns:
+      - name: request_id
+        description: Unique ID. Empty for information requests.
+        tests:
+          - unique
+      - name: request_nature_fr
+        tests:
+          - accepted_values:
+              values: ["Requete", "Information", "Commentaire", "Plainte"]
+      - name: created_at
+        tests:
+          - not_null
+      - name: last_status
+        tests:
+          - accepted_values:
+              values:
+                - "Terminée"
+                - "Refusée"
+                - "Prise en charge"
+                - "Annulée"
+                - "Transmise pour traitement"
+                - "Acceptée"
+                - "Supprimée"
+                - "Réactivée"
+                - "Urgente"

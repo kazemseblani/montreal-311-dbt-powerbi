@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Montréal 311 service requests (CSV, 2022 to date), Ville de Montréal,
+      licensed CC-BY 4.0.
+    meta:
+      external_location: "read_csv('{{ var('raw_311_path') }}', header=true, all_varchar=true)"
+    tables:
+      - name: requetes311

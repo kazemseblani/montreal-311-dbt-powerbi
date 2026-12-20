@@ -7,9 +7,12 @@ model-paths: ["models"]
 seed-paths: ["seeds"]
 test-paths: ["tests"]
 
+vars:
+  raw_311_path: data/raw/requetes311.csv
+
 models:
   montreal_311:
     staging:
-      +materialized: view
+      +materialized: table
     marts:
       +materialized: table
