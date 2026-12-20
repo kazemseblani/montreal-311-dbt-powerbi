@@ -1,6 +1,6 @@
 # Montréal 311 Analytics: dbt and Power BI
 
-![CI](https://github.com/mirzakazem/montreal-311-dbt-powerbi/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/kazemseblani/montreal-311-dbt-powerbi/actions/workflows/ci.yml/badge.svg)
 
 An analytics engineering project on the City of Montréal's open **311 service request** data (3.3 million contacts, 2022 to date). A dbt project on DuckDB turns the raw CSV into a tested star schema, and a Power BI report on top answers: what do residents ask for, where, and how quickly does the city respond?
 
