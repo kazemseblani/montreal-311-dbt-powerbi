@@ -86,6 +86,13 @@ tests/            singular dbt tests and the synthetic sample file
 powerbi/          Power BI project (report definition, measures, queries)
 docs/img/         report screenshots
 ```
+## Documentation
+
+📖 **[Browse the live dbt docs](https://kazemseblani.github.io/montreal-311-dbt-powerbi/)** with the full lineage graph, column descriptions and tests.
+
+Example model page: [`dim_activity`](https://kazemseblani.github.io/montreal-311-dbt-powerbi/#!/model/model.montreal_311.dim_activity)
+
+> The docs are built in CI from a small synthetic sample, so row counts and stats are illustrative.
 
 ## Data source
 
